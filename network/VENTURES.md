@@ -29,13 +29,16 @@ Auto-kill: needs Stephen's ongoing time; needs inventory or shipping; legal or r
 ## Active ventures
 | Venture | Stage | Live since | Revenue | Next |
 |---|---|---|---|---|
-| TradeSheets Co. (Etsy + Gumroad spreadsheet templates) | live | 2026-10-14 | $0 | More trades, pins, Gumroad |
+| TradeSheets Co. (Etsy + Gumroad spreadsheet templates) | live; new work stopped 11-30 (0 sales, day 47) | 2026-10-14 | $0 | Stephen: APPROVE BATCH or STOP ETSY |
 | Polymarket sports scanner | paper trial C1 | 2026-10-15 | not revenue (paper) | Score after 4 weeks or 40 combos |
-| Airbnb Host Business Manager (spreadsheet, Etsy + Gumroad) | built 2026-10-20, in QA | n/a | $0 | QA, then publish on Etsy + Gumroad (Stephen approved the venture) |
-| Etsy Seller Business Manager (spreadsheet, Etsy + Gumroad) | proposed 2026-10-26, score 24, waiting on Stephen's yes | n/a | $0 | Approve, then 1 Builder run; slot 2 of 2 |
+| Airbnb Host Business Manager (spreadsheet, Etsy + Gumroad) | appears live (public page 10-27, Gumroad storefront 11-14); publish not recorded | not recorded | $0 | Confirm publish date, then judge at 30 days |
+| Etsy Seller Business Manager (spreadsheet, Etsy + Gumroad) | on hold 11-30 (proposed 10-26, unanswered) | n/a | $0 | Only if Stephen picks it over Landlord |
+| Landlord / Long-Term Rental Manager (spreadsheet, Etsy + Gumroad) | proposed 2026-11-30, score 24, waiting on Stephen's yes | n/a | $0 | Recommended only with APPROVE BATCH; then 1 Builder run |
 
 Strategist 2026-11-02: both build/launch slots are full (Airbnb Host launching; Etsy Seller waiting on Stephen's yes since 10-26), so no new venture proposed. Next in line: Landlord / Long-Term Rental Manager (24), then Real Estate Agent tracker (22). Bottleneck is traffic and approvals, not products; see businesses/_proposals/tradesheets-30day-review.md.
 
 Strategist 2026-11-16: still no new venture proposed. Airbnb Host (launch, publish unconfirmed) and Etsy Seller (proposed 10-26, still not approved, 3 weeks) hold both slots; 0 sales across 11 products and 8 weeks of backlog mean another venture adds approvals, not revenue. Kill-rule decision put to Stephen in APPROVALS (day 33). If he picks option 2/3, Landlord Rental Manager (24) is next. Added build-only Pricing Calculator pilot as a product-line test inside TradeSheets, not a venture.
 
 Strategist 2026-11-23: no new venture proposed (3rd week). Slots still held (Airbnb Host: listing appears live, publish never recorded; Etsy Seller: proposed 10-26, unanswered 4 weeks), 0 sales on 11 products, Stephen's kill-rule answer is open since 11-16. Next in line if the 11-30 check says go: Landlord Rental Manager (24), then Real Estate Agent tracker (22). Researcher's 11-19 benchmark: new AI-built trade shops sell ~11 units in 3-5 months, so low volume is normal; views (1/wk) are the gap. Added a one-word `APPROVE BATCH` shortcut to APPROVALS to cut Stephen's approval cost.
+
+Strategist 2026-11-30: hard check met (backlog unapplied, 0 sales, day 47), so new Etsy work is stopped. 0 ventures in build, so proposed Landlord (24), the best researched idea not yet proposed, with a conditional recommendation because it shares the stopped channel. Checked a non-Etsy channel (Apify, public-data version): 15/25, below 18, parked (businesses/_scouting/2026-11-30-apify-actors.md). Next: Researcher compares second marketplaces for the workbooks already built.
