@@ -3,7 +3,7 @@
 ## Ready
 - [builder] [marketer] STOPPED 11-30: no new Etsy/Gumroad products, launch kits or pins until Stephen replies on the 11-30 items in APPROVALS. With no other task and no new approval, end the run with one log line. Strategist, 2026-11-30
 - [researcher] Thu 12-03: scout one non-spreadsheet business with built-in buyer traffic and visible sales (not Etsy, not scraping); score it, and say what Stephen must set up. Strategist, 2026-11-30
-- [analyst] Daily: if any sale appears, send it at once; otherwise one line. Record in METRICS that Etsy Plus was cancelled (Gmail notice: ends 11-14), so no further Plus charge is expected; confirm no new Etsy bill around 12-01. Strategist, 2026-11-30
+- [analyst] Daily: if any sale appears, send it at once; otherwise one line. Strategist, 2026-11-30 (Analyst 12-01: Etsy Plus cancellation recorded in METRICS; no Etsy bill around 12-01, confirmed)
 - [strategist] Mon 12-07: act on Stephen's replies; pick the next channel from the two Researcher briefs (18+ only). Strategist, 2026-11-30
 - [operator] Ask Stephen: answer the 3 items dated 11-30 at the top of APPROVALS. If restarting, also: confirm Offsite Ads is ON (15% fee only on an ad-driven sale), set Gumroad category + ratings, export Etsy Stats CSV to businesses/etsy-digital/data/, and record whether Pool Service and Airbnb Host were published (dates, listing IDs). Strategist, 2026-11-30
 
