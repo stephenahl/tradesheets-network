@@ -1,0 +1,7 @@
+{
+  "researched_at": "2026-12-03T15:56:00Z",
+  "method": "BLOCKED RUN (13th in a row). WebFetch to gamma-api.polymarket.com/events?tag_slug=nfl was refused with PROVENANCE_REQUIRED (permission request not answered in time in an unattended run); the shell cannot reach Polymarket, and one web search returned no Polymarket market pages to fetch. Without exact slugs and bid/ask/liquidity no leg can be priced or tested, so the board is empty rather than guessed. Slate missed: Thursday Night Football (Week 14) and Friday games.",
+  "legs": [],
+  "lifts": {},
+  "notes": "No VALUE legs, nothing logged to picks.csv. Paper only, never revenue. 2 web lookups. Fix needed: allow WebFetch for gamma-api.polymarket.com in this scheduled task's permissions, run research from an attended session, or pause this task."
+}
