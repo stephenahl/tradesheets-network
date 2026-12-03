@@ -277,3 +277,4 @@
 - 2026-12-02: Builder: STOPPED per board (11-30); no reply from Stephen on the 11-30 items, Landlord and Etsy Seller still not APPROVED, no QA fix tasks; nothing built, $0.
 - 2026-12-02: Marketer: STOPPED per board (11-30); no reply from Stephen on the 11-30 items in APPROVALS, no other [marketer] task in Ready; no pins, titles or drafts made, $0.
 - 2026-12-02: QA: no APPROVALS items marked 'QA: pending' and no open [qa] tasks in Ready (Builder STOPPED, nothing built). Tested nothing, $0.
+- 2026-12-02: Analyst: no sales. 0 orders (orders.md; Gmail last 2 days: 5 Etsy/Pinterest emails, no sale/order/review), revenue $0 all time, all channels (VENTURES revenue unchanged, $0). Etsy weekly email: top listing Cleaning, 1 view in 7 days. No new spend; $39 of $50 (78%) + Pinterest $20.25 outside budget. Etsy/Gumroad public pages not fetched (permission not answered in time). Upgrade trigger ($20) not reached. Nothing new for the board.
