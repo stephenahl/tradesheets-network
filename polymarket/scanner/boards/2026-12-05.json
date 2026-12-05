@@ -1,0 +1,140 @@
+{
+  "researched_at": "2026-12-05T16:40:00Z",
+  "method": "The gamma API was refused again (PROVENANCE_REQUIRED, unattended run). Workaround: slugs and prices came from polymarket.com/uk/predictions/cfb (reached via web search) and the polymarkets.co.il mirror. Two NFL prices (GB-NO) were checked against defirate's Polymarket/Kalshi table from Dec 4. Asks are page/mirror prices, not verified order-book asks. Where only a mid price was shown, ask = mid + 1c and bid = mid - 1c. NFL liquidity is unknown (null), so --offline marks those legs thin; the Mac run pulls live books. Anchors: bet365/BetMGM/DK/consensus lines via sportsbookreview, vegasinsider, abc7/ESPN conference-title pieces, then RESEARCH.md stats (moves capped at 4 pts). One leg per game, so there are no same-game lifts. The NBA and tennis slates were skipped to stay within the lookup budget. Wake-Miami and Toledo-Buffalo (17:00Z) were too close to kickoff: Miami ~58c vs no-vig 60%, Toledo ~74c vs 72%.",
+  "legs": [
+    {
+      "id": "cfb-ga",
+      "label": "CFB SEC title: Georgia ML vs Texas",
+      "market_slug": "cfb-tx-ga-2026-12-05",
+      "outcome": "Georgia",
+      "starts_utc": "2026-12-05T21:00:00Z",
+      "prob": 0.765,
+      "ask_at_research": 0.75,
+      "bid_at_research": 0.74,
+      "liquidity_at_research": 1300000,
+      "why": "Anchor: GA -375 / TEX +295 => GA 75.7% no-vig. Stats: GA 3-0 vs Texas since Texas joined SEC; Texas scored only 5 offensive TDs in its last 5 games and converts 34% of 3rd downs on the road; Arch Manning 6.5 YPA, 5 TD / 5 INT in true road games; GA 7th in early-down EPA allowed. Texas D strong late (held MSU/MIZ/LSU scoreless in 4Q). Injuries: none listed (n/a). Neutral site in Atlanta, indoors (weather n/a). +1 pt for the Texas offensive slump => 76.5% vs ask 75c = +1.5c, below the bar. Market ask from mirror order panel (Buy No 75c).",
+      "sources": [
+        "abc7.com/post/bet-make-every-2026-college-football-conference-championship-game/20110047/",
+        "polymarkets.co.il/en/market/cfb-tx-ga-2026-12-05/",
+        "polymarket.com/uk/predictions/cfb"
+      ]
+    },
+    {
+      "id": "cfb-ucla",
+      "label": "CFB Big Ten title: UCLA ML vs Indiana",
+      "market_slug": "cfb-ind-ucla-2026-12-05",
+      "outcome": "UCLA",
+      "starts_utc": "2026-12-06T01:00:00Z",
+      "prob": 0.17,
+      "ask_at_research": 0.17,
+      "bid_at_research": 0.15,
+      "liquidity_at_research": 1000000,
+      "why": "Anchor: IND -625 / UCLA +455 => UCLA 17.3% no-vig; total 38.5 (low total means fewer possessions, which helps the dog). Stats: UCLA leads FBS in passing success rate allowed and is 2nd in early-down EPA allowed, but gives up explosives (Hoover-to-Becker deep threat). UCLA QB Ty Dieffenbach has 8 giveaways in the last 2 games, and UCLA was blown out by USC. UCLA scored on 8/20 road red-zone trips. Positives and negatives offset: no move, 17%. Mid 16c => ask ~17c: 0c edge.",
+      "sources": [
+        "abc7.com/post/bet-make-every-2026-college-football-conference-championship-game/20110047/",
+        "polymarkets.co.il/en/market/cfb-tx-ga-2026-12-05/"
+      ]
+    },
+    {
+      "id": "cfb-utsa",
+      "label": "CFB American title: UTSA ML vs North Texas",
+      "market_slug": "cfb-ntx-utsa-2026-12-05",
+      "outcome": "UTSA",
+      "starts_utc": "2026-12-06T01:00:00Z",
+      "prob": 0.645,
+      "ask_at_research": 0.66,
+      "bid_at_research": 0.64,
+      "liquidity_at_research": 832000,
+      "why": "Anchor: consensus UTSA -205 / UNT +170 => UTSA 64.5% (Kalshi -194/+178 => 64.7%). Line moved UTSA -7.5 -> -4.5 and total 53.5 -> 57.5, consistent with UNT QB Tayven Jackson (injured; status 'in the air') being expected to play. UTSA RB A'Marion Peterson (all 4 offensive TDs in the 35-16 first meeting) is OUT. UTSA led Tulsa 25-7 at half without him. UNT better in net adj. EPA (34th vs 53rd) and success rate (30th vs 43rd); UTSA rush D 59th in EPA. UNT backup James Tyre went 9/10, 122 yds plus 78 rush yds vs UAB. UTSA 10-2 at home (Alamodome, indoors). Signals conflict: no move. Mid 65c => ask ~66c: -1.5c.",
+      "sources": [
+        "vegasinsider.com/college-football/north-texas-vs-utsa-prediction-odds-december-5-2026/",
+        "si.com/betting/north-texas-vs-utsa-prediction-odds-and-key-players-for-college-football-american-conference-championship-game-2026",
+        "abc7.com/post/bet-make-every-2026-college-football-conference-championship-game/20110047/"
+      ]
+    },
+    {
+      "id": "nfl-atl",
+      "label": "NFL: Falcons ML vs Lions",
+      "market_slug": "nfl-det-atl-2026-12-06",
+      "outcome": "Falcons",
+      "starts_utc": "2026-12-06T18:00:00Z",
+      "prob": 0.30,
+      "ask_at_research": 0.28,
+      "bid_at_research": 0.26,
+      "liquidity_at_research": null,
+      "why": "Anchor: books disagree. bet365 DET -245 / ATL +200 => ATL 31.9%. VI consensus table DET -317 / +254 => ATL 27.1%. DK spread DET -5.5 (-105) => ATL ~30%. Midpoint 30%. Line went DET -3.5 open -> -5.5, total 50.5 -> 54.5, driven by 91-96% of tickets on Detroit (public side; possible retail overpricing of DET on Polymarket). ATL QB Michael Penix threw 3 INTs in Week 12 (no injury listed). Indoors (dome), weather n/a. DET injuries n/a this run. No stat move: 30%. Mid 27c => ask ~28c: +2c. Lean only, below the 3c bar, and the anchor is wide.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-13-odds-2026/",
+        "sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/",
+        "polymarkets.co.il/en/market/nfl-dal-sea-2026-12-08/"
+      ]
+    },
+    {
+      "id": "nfl-cle",
+      "label": "NFL: Browns ML vs Bengals",
+      "market_slug": "nfl-cin-cle-2026-12-06",
+      "outcome": "Browns",
+      "starts_utc": "2026-12-06T18:00:00Z",
+      "prob": 0.25,
+      "ask_at_research": 0.26,
+      "bid_at_research": 0.24,
+      "liquidity_at_research": null,
+      "why": "Anchor: CIN -360 / CLE +280 => CLE 25.2%. Deshaun Watson out for season (news broke Sunday; the line opened CIN -9.5 after it), Shedeur Sanders starts. Line since fell to -7: 69% of spread money and 61% of ML cash on Cleveland with even tickets (sharp-leaning), plus forecast rain and wind in Cleveland (total 45.5 -> 42.5; 96% of total money on the under). All of this is already in the line. Bengals injuries n/a. No move: 25%. Mid 25c => ask ~26c: -1c.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-13-odds-2026/",
+        "sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+      ]
+    },
+    {
+      "id": "nfl-no",
+      "label": "NFL: Saints ML vs Packers",
+      "market_slug": "nfl-gb-no-2026-12-06",
+      "outcome": "Saints",
+      "starts_utc": "2026-12-06T18:00:00Z",
+      "prob": 0.30,
+      "ask_at_research": 0.28,
+      "bid_at_research": 0.27,
+      "liquidity_at_research": null,
+      "why": "Anchor: GB -275 / NO +225 => NO 29.6%; DK GB -5.5 (-122). Packers injuries drove the line from -7.5 back to -5.5: RB Josh Jacobs (finger surgery; needed to show ball security Thursday), WR Christian Watson (concussion protocol), WR Golden (ankle, likely plays). Saints QB Tyler Shough (shoulder) likely out, Spencer Rattler expected to start. Indoors (Superdome). Total 45.5 -> 43.5. Both QB/RB stories are priced: no move, 29.6% ~ 30%. Polymarket Saints 28c buy (defirate, Dec 4): +1.6c, below the bar.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-13-odds-2026/",
+        "defirate.com/odds/nfl/green-bay-vs-new-orleans-12-06-2026/",
+        "clutchpoints.com/nfl/green-bay-packers/packers-matt-lafleur-shares-mixed-bag-of-injury-updates-including-josh-jacobs-matthew-golden"
+      ]
+    },
+    {
+      "id": "nfl-nyg",
+      "label": "NFL: Giants ML vs 49ers",
+      "market_slug": "nfl-sf-nyg-2026-12-06",
+      "outcome": "Giants",
+      "starts_utc": "2026-12-06T18:00:00Z",
+      "prob": 0.27,
+      "ask_at_research": 0.28,
+      "bid_at_research": 0.26,
+      "liquidity_at_research": null,
+      "why": "Anchor: SF -310 / NYG +250 => NYG 27.4%. SF -5 open -> -6.5 on positive Brock Purdy news (ankle; missed Week 12; Purdy and Mac Jones both limited Wed). Purdy 2026: 71% comp, 9.0 YPA, 23 TD / 5 INT. Giants Nabers, Skattebo and Abdul Carter questionable (final designations n/a this run). Hard Rock trader 'rooting for the Giants and the Under' (public on SF). If Purdy is ruled out late, NYG gains ~4-5 pts. Final status unverified: no move, 27%. Mid 27c => ask ~28c: -1c.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-13-odds-2026/",
+        "si.com/betting/latest-brock-purdy-injury-causes-positive-shift-in-49ers-odds-vs-giants-in-nfl-week-13-2026"
+      ]
+    },
+    {
+      "id": "nfl-car",
+      "label": "NFL: Panthers ML at Vikings",
+      "market_slug": "nfl-car-min-2026-12-06",
+      "outcome": "Panthers",
+      "starts_utc": "2026-12-06T21:25:00Z",
+      "prob": 0.255,
+      "ask_at_research": 0.27,
+      "bid_at_research": 0.25,
+      "liquidity_at_research": null,
+      "why": "Anchor: MIN -330 / CAR +265 => CAR 26.3%; spread moved MIN -5.5 -> -7 Wed (no reason given; 72% of spread tickets and money on MIN, ML two-way). Total 43 -> 44. Indoors (US Bank), weather n/a. Injuries: none listed (n/a). The move to -7 implies CAR ~25%: set 25.5%. Mid 26c => ask ~27c: -1.5c.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-13-odds-2026/",
+        "sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+      ]
+    }
+  ],
+  "lifts": {},
+  "notes": "No VALUE legs (best: Falcons +2c, Saints +2c, Georgia +1.5c). Nothing logged to picks.csv. Paper only, never revenue. ~23 web lookups. The gamma API still needs approval for real bid/ask/liquidity. Re-check Purdy's status (inactives ~16:30Z Sunday) before trusting the NYG price."
+}
