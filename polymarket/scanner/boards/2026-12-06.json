@@ -1,0 +1,79 @@
+{
+  "researched_at": "2026-12-06T16:55:00Z",
+  "method": "The gamma API, polymarket.com and the polymarkets.co.il mirror were refused for direct fetches again (PROVENANCE_REQUIRED, unattended run); only the HOU-PIT mirror page loaded because a search result linked it. Prices come from defirate's Polymarket / Polymarket US / Kalshi tables (Dec 5 19:34 ET blended board; SF-NYG updated Dec 6 11:03 ET) and the mirror. Asks are page prices, not verified order-book asks; where only a mid was shown, ask = mid and bid = mid - 1c. Slugs follow yesterday's verified pattern (nfl-det-atl, nfl-sf-nyg) and the mirror (nfl-hou-pit-2026-12-07); nfl-phi-ari-2026-12-06 is inferred, not verified. Anchors: Fox Sports odds pages (Dec 6 08:27-14:02 UTC), bet365 via sportsbookreview (Dec 4), FanDuel/DK via NBC Sports Philadelphia and PhillyVoice. Moves capped at 4 pts. One leg per game, so no same-game lifts. This board covers the games not checked yesterday plus re-checks of yesterday's two closest leans (ATL, NYG) with newer lines. NBA and tennis skipped to stay within the lookup budget. Quick no-vig vs market check of the rest (no deeper research): CIN 74.8% vs 76c, GB 70.4% vs 72c, CHI 60.2% vs 61c, TB 71.8% vs 72c, WAS 65.1% vs 66c, DEN 91.1% vs 92c, BUF 79.8% vs 80c, MIN 73.7% vs 74c (all within 1-2c, Dec 4 bet365 lines vs Dec 5 blended prices).",
+  "legs": [
+    {
+      "id": "nfl-nyg",
+      "label": "NFL: Giants ML vs 49ers",
+      "market_slug": "nfl-sf-nyg-2026-12-06",
+      "outcome": "Giants",
+      "starts_utc": "2026-12-06T18:00:00Z",
+      "prob": 0.245,
+      "ask_at_research": 0.24,
+      "bid_at_research": 0.23,
+      "liquidity_at_research": null,
+      "why": "Anchor: Fox Sports Dec 6 SF -370 / NYG +294 (SF -7.5, total 47.5) => NYG 24.4% no-vig. Line moved SF -6.5 -> -7.5 after Purdy rejoined the team Saturday night and was cleared (no designation); Purdy 2026: 9.0 YPA, 23 TD / 5 INT. SF 10-1; Deebo Samuel OUT, Mike Evans (Achilles), Buckner (stinger), Puni (OL) questionable. NYG 7-3-1 (won as 6-pt home dog vs JAX); Skattebo OUT, Tracy Jr doubtful (RB room thin), Nabers (heel), Carter (neck), CB Banks and Black questionable. Weather 43F, 5 mph (n/a for side). 95-96% of ML money on SF (public). Yesterday's 28c ask is gone: Polymarket US now 24c, Kalshi 24c. No move from anchor beyond rounding: 24.5% vs 24c = +0.5c. No edge.",
+      "sources": [
+        "foxsports.com/nfl/week-13-san-francisco-49ers-vs-new-york-giants-dec-06-2026-game-boxscore-11300?tab=odds",
+        "bettorsinsider.com/nfl/2026/12/06/brock-purdy-rejoins-49ers-start-giants-line-holds/",
+        "defirate.com/odds/nfl/san-francisco-vs-new-york-giants-12-06-2026/",
+        "deadspin.com/prediction-markets/trending/nfl/49ers-vs-giants-predictions-12-6-2026/"
+      ]
+    },
+    {
+      "id": "nfl-atl",
+      "label": "NFL: Falcons ML vs Lions",
+      "market_slug": "nfl-det-atl-2026-12-06",
+      "outcome": "Falcons",
+      "starts_utc": "2026-12-06T18:00:00Z",
+      "prob": 0.27,
+      "ask_at_research": 0.26,
+      "bid_at_research": 0.25,
+      "liquidity_at_research": null,
+      "why": "Anchor: Fox Sports Dec 6 DET -315 / ATL +253 (DET -6.5, total 53.5) => ATL 27.2% no-vig (line moved DET -5.5 -> -6.5 since Dec 1; yesterday's wide 27-32% anchor has resolved toward DET). QB: Penix (back) expected to play, 10 TD / 10 INT, 190 pass yds/g team; Dalton backup. ATL 3-8, lost 4 straight, all by 14+. DET 8-3, 29.4 ppg vs ATL 26.0 allowed; Gibbs 1,303 rush yds, 16 TD; DET allows 98 rush yds/g vs ATL 118. Injuries: DET CB Rakestraw OUT, LB Rodriguez IR, S Branch and DE Moore questionable, Pacheco not activated; ATL CB Bowman OUT, WR Dotson OUT, LB Deablo IR, LG Bergeron questionable. Dome (weather n/a). DET's secondary injuries offset by ATL's slump: no move. 27% vs blended 26c = +1c. No edge.",
+      "sources": [
+        "foxsports.com/nfl/week-13-detroit-lions-vs-atlanta-falcons-dec-06-2026-game-boxscore-11303",
+        "rotowire.com/betting/nfl/game.php?id=2978742",
+        "si.com/betting/lions-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwt3g7nj",
+        "defirate.com/odds/nfl/week-13/"
+      ]
+    },
+    {
+      "id": "nfl-ari",
+      "label": "NFL: Cardinals ML vs Eagles",
+      "market_slug": "nfl-phi-ari-2026-12-06",
+      "outcome": "Cardinals",
+      "starts_utc": "2026-12-06T21:05:00Z",
+      "prob": 0.355,
+      "ask_at_research": 0.36,
+      "bid_at_research": 0.35,
+      "liquidity_at_research": null,
+      "why": "Anchor: Dec 1-3 books PHI -4.5 (DK -224/+187, FD -220/+184, MGM/CZR -225/+185) => ARI ~34%; line has since moved to PHI -3.5 (defirate Dec 5, prediction-market average PHI -187), roughly ARI 37%. Cause of the move not found (n/a). ARI QB: Kedon Slovis expected to start (Carson Beck out, back spasms), described as 5th-string with 20 career snaps; ARI scored 33 pts in last 4 games, 31st in pass yds/play. PHI 4-7 with Joe Milton (331 yds, 3 TD in 39-38 win at DAL); Barkley stinger (status n/a), DeVonta Smith banged up, run game weak without Barkley. ARI D allows 29.2 ppg (30th). Dome/roof (weather n/a). Took the midpoint of old and new anchors: 35.5% vs 36c ask = -0.5c. No edge; slug inferred.",
+      "sources": [
+        "defirate.com/odds/nfl/philadelphia-vs-arizona-12-06-2026/",
+        "phillyvoice.com/eagles-cardinals-week-13-odds-preview-spread-money-lines-joe-milton-devonta-smith-trey-mcbride/",
+        "nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-analysis/eagles-vs-cardinals-betting-guide-odds-props-and-picks/771726/"
+      ]
+    },
+    {
+      "id": "nfl-pit",
+      "label": "NFL SNF: Steelers ML vs Texans",
+      "market_slug": "nfl-hou-pit-2026-12-07",
+      "outcome": "Steelers",
+      "starts_utc": "2026-12-07T01:20:00Z",
+      "prob": 0.46,
+      "ask_at_research": 0.46,
+      "bid_at_research": 0.45,
+      "liquidity_at_research": 3700000,
+      "why": "Anchor: bet365 Dec 4 HOU -133 / PIT +113 => PIT 45.1% no-vig; spread moved HOU -1.5 -> -2.5, total 38.5. PIT QB Mason Rudolph (Rodgers released); PIT beat DEN 27-5 last week. PIT out: LB Jack Sawyer, CB Brandin Echols. HOU: DE Danielle Hunter OUT (hamstring) weakens the pass rush vs Rudolph; WRs Tank Dell and Marvin Harrison Jr questionable. HOU started 0-4, won in OT over BAL (no Lamar) last week. Weather: heavy rain, ~15 mph wind (supports the low total; slight edge to the home run game, small). +1 pt for Hunter out => 46% vs 46c ask (mirror Buy No 46c, defirate 46c all venues). No edge.",
+      "sources": [
+        "sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/",
+        "defirate.com/odds/nfl/houston-vs-pittsburgh-12-06-2026/",
+        "polymarkets.co.il/en/market/nfl-hou-pit-2026-12-07/",
+        "deadspin.com/prediction-markets/trending/nfl/houston-texans-v-pittsburgh-steelers-predictions-12-6-2026/"
+      ]
+    }
+  ],
+  "lifts": {},
+  "notes": "No VALUE legs (best: Falcons +1c, Giants +0.5c). Yesterday's Falcons and Giants leans closed: both lines moved toward the favorites (DET -6.5, SF -7.5 with Purdy cleared). Nothing logged to picks.csv. Paper only, never revenue. ~33 web lookups. Direct Polymarket fetches still need approval for real bid/ask/liquidity."
+}
