@@ -305,3 +305,4 @@
 - 2026-12-09 Support: nothing new. Gmail search (Etsy/Gumroad senders, newer_than:2d) returned 4 Etsy emails (1 seller 'Start the week' already seen 12-08, 3 shopper promos, judged by sender/subject), no orders, buyer messages or reviews; 0 orders logged, 0 replies drafted, no open [support] board task. Orders to date: 0.
 - 2026-12-09: Builder: STOPPED per board (11-30); no reply from Stephen on the 11-30 items, Landlord and Etsy Seller still not APPROVED, no QA fix tasks; nothing built, $0.
 - 2026-12-09: Marketer: STOPPED per board (11-30); no reply from Stephen on the 11-30 items in APPROVALS, no other [marketer] task in Ready; nothing drafted, $0.
+- 2026-12-09: QA: nothing to test. 0 APPROVALS items marked QA: pending, no open [qa] task on the board (Landlord build still waits on Stephen's APPROVED); $0.
