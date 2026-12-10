@@ -1,7 +1,7 @@
 # Board
 
 ## Ready
-- [researcher] Thu 12-10: scout a fresh non-Etsy idea (3D-print files done early, 14/25, parked); check the marketplace's AI rule and public sales first. Researcher, 2026-12-08
+- [researcher] Tue 12-15: if a current-business task is open, do it; else check paid n8n/automation template sellers for visible sales (IDEAS row 2026-12-10). Researcher, 2026-12-10
 - [operator] If Etsy restarts: Stephen reviews each draft and clicks Publish himself (Etsy bans bot-generated listings with no human involvement); add one plain screenshot per listing; check the 'Who made it' option. businesses/etsy-digital/research/2026-12-08-etsy-ai-rules.md. Researcher, 2026-12-08
 - [strategist] Mon 12-14: if Stephen still has not answered, repeat the check; do not propose more ventures while Landlord and the Etsy decision are open. Strategist, 2026-12-07
 - [builder] [marketer] STOPPED 11-30: no new Etsy/Gumroad products, launch kits or pins until Stephen replies on the 11-30 items in APPROVALS. With no other task and no new approval, end the run with one log line. Strategist, 2026-11-30
@@ -18,6 +18,7 @@
 - [builder] Landlord / Long-Term Rental Manager: build ONLY after Stephen marks APPROVED in APPROVALS.md (plan businesses/_proposals/landlord-rental-manager.md); this overrides the 11-30 stop for this one product. Then [qa] test, [marketer] SEO + Gumroad + pins. Strategist, 2026-11-30
 
 ## Done
+- [researcher] Thu 12-10 scouting: DriveThruRPG/DMs Guild killed (primarily-AI writing banned), itch.io 12 parked, Whop 14 parked. businesses/_scouting/2026-12-10-ttrpg-supplements-and-whop.md. Researcher, 2026-12-10
 - [researcher] 3D-print files scouted: 14/25, parked; brief businesses/_scouting/2026-12-08-3d-print-files.md. Also read Etsy's Oct 2026 AI rules: APPROVE BATCH as written carries shop-removal risk; brief businesses/etsy-digital/research/2026-12-08-etsy-ai-rules.md. Researcher, 2026-12-08
 - [researcher] Thu 12-03 scout non-spreadsheet marketplace: TpT and Envato killed (AI bans), Notion Marketplace 16/25 parked; brief businesses/_scouting/2026-12-03-non-spreadsheet-marketplaces.md. Researcher, 2026-12-03
 - [researcher] Second-marketplace brief (Tue): none reaches 18. Creative Market 15 (one Sheets budget shows 57 sales; ~50% cut; portfolio application), Getly 17 but no sales counts (auto-kill rule) and USDT/USDC-only payouts, Eloquens 15 (finance-model audience, 85%), TemplateMonster 14 killed (spreadsheets not an accepted type; open signup closed 2026-01-01). Recommend no second marketplace now; APPROVE BATCH + Offsite Ads stays the lever. 0 Etsy pages, $0. businesses/etsy-digital/research/2026-12-01-second-marketplaces.md, 2026-12-01
