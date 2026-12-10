@@ -1,0 +1,154 @@
+{
+  "researched_at": "2026-12-10T16:20:00Z",
+  "method": "Gamma API WebFetch refused again (PROVENANCE_REQUIRED, unattended run). Prices: defirate (TNF, Dec 9 17:14 ET), coinstats Polymarket/Kalshi pages (NBA, ~15:57 UTC Dec 10), Kalshi matchup page (MIN-SAC). Asks are page prices, not verified order-book asks; bid = ask - 1c where not shown. NBA slugs from coinstats (nba-det-phi, nba-por-dal, nba-cle-mia, nba-den-gsw, nba-nyk-cha verified on that site); nba-uta-lal from coinstats link; nba-min-sac and nfl-min-ne inferred. Anchors: DraftKings via ESPN odds page (all 13 NBA games), Fox Sports + DK (TNF). Injuries: TalkBasket Dec 10 7:45 ET, patriots.com Dec 9 report. Quick no-vig check of the remaining NBA games, all within 1c: NYK 63.7% vs 64c, ORL 73.4% vs 74c, IND 63.7% vs 64-65c, BKN 50.4% vs 52c (-1.6c), TOR 69.9% vs 71c (MIL 30.1% vs ~30c), OKC 59.3% (PHX 40.7% vs ~42c), HOU 77.0% vs 79c. No CFB FBS games in window; tennis off-season (no liquid markets found), so skipped.",
+  "legs": [
+    {
+      "id": "nfl-ne",
+      "label": "NFL TNF: Patriots ML vs Vikings",
+      "market_slug": "nfl-min-ne-2026-12-10",
+      "outcome": "Patriots",
+      "starts_utc": "2026-12-11T01:15:00Z",
+      "prob": 0.33,
+      "ask_at_research": 0.32,
+      "bid_at_research": 0.31,
+      "liquidity_at_research": null,
+      "why": "Anchor: Fox Sports Dec 9 MIN -235 / NE +193 => NE 32.7% no-vig (DK MIN -250/+206 at -5.5 => 31.4%). Spread moved MIN -6.5 -> -5.5 (Dec 6) -> -4.5 (Dec 8, teamrankings); public 86-88% of ML on MIN. QB: Drake Maye (fibula) OUT; Tommy DeVito starts (2-0 as starter incl. upset of BUF; chest, full practice). MIN QB Kirk Cousins 3-1 since trade; Jefferson 37 rec / 54 tgt in those 4 games, 219 yds wk13. MIN D top-5 EPA/play, 'top pressure team', but OLB Van Ginkel (shoulder, season-ending) and CB Isaiah Rodgers OUT, Cashman questionable: pass rush and CB depth thinner vs DeVito. NE: all others full practice (Barmore, C. Davis, Douglas, Moses); A.J. Brown, Henderson on IR. Short week for both; NE home, possible letdown after BUF win (covers). Weather: 48F, rain possible, wind ~12 mph Tue (Thursday wind n/a). Van Ginkel news (Dec 9) came after the move to -4.5, small extra for NE: +0.3 pt => 33% vs 32c (Polymarket/Polymarket US/Kalshi all 32c, defirate Dec 9). No edge. Slug inferred, not verified; Polymarket intl 24h volume only $684 (Polymarket US $70K).",
+      "sources": [
+        "foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311?tab=odds",
+        "si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+        "teamrankings.com/nfl/matchup/vikings-patriots-week-14-2026/spread-movement",
+        "defirate.com/odds/nfl/minnesota-vs-new-england-12-10-2026/",
+        "covers.com/nfl/vikings-vs-patriots-prediction-picks-odds-early-leans-week-14-2026"
+      ]
+    },
+    {
+      "id": "nfl-ne-under",
+      "label": "NFL TNF: Vikings-Patriots Under 39.5",
+      "market_slug": "nfl-min-ne-2026-12-10 (total 39.5; slug inferred)",
+      "outcome": "Under",
+      "starts_utc": "2026-12-11T01:15:00Z",
+      "prob": 0.51,
+      "ask_at_research": 0.5,
+      "bid_at_research": 0.49,
+      "liquidity_at_research": null,
+      "why": "Anchor: Fox Sports total 39.5 O -109 / U -111 => Under 50.3% no-vig (DK -110/-110 = 50%). Total opened 43.5 and fell 4 pts (Maye out); 78-80% of total bets/money on Under, so the drop is priced. Stats: MIN Under 9-3, NE Over 8-4; Cousins 6/15 red-zone TDs since return; MIN D top-5 EPA/play; DeVito backup QB. Against: MIN without Van Ginkel and CB Rodgers; NE O 54c for team total over 16.5. Weather: rain possible, 48F, wind ~12 mph (below the 15 mph rule). Closing totals under 40 went Under 56% this season (covers; weak sample). +0.7 pt => 51% vs Under ask ~50c (Over 51c on Kalshi/Polymarket US). No edge; Under ask derived, not quoted.",
+      "sources": [
+        "foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311?tab=odds",
+        "defirate.com/odds/nfl/minnesota-vs-new-england-12-10-2026/",
+        "covers.com/nfl/vikings-vs-patriots-prediction-picks-odds-early-leans-week-14-2026",
+        "si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+      ]
+    },
+    {
+      "id": "nba-det",
+      "label": "NBA: Pistons ML at 76ers",
+      "market_slug": "nba-det-phi-2026-12-10",
+      "outcome": "Pistons",
+      "starts_utc": "2026-12-11T00:00:00Z",
+      "prob": 0.36,
+      "ask_at_research": 0.37,
+      "bid_at_research": 0.36,
+      "liquidity_at_research": 127000,
+      "why": "Anchor: DraftKings (ESPN) DET +164 / PHI -197, PHI -4.5 => DET 36.4% no-vig. Injuries (TalkBasket 7:45 ET Dec 10): Cade Cunningham OUT (knee tendinopathy) and Jalen Duren OUT (hamstring/ankle); both were already listed doubtful when the line was set, so priced. Records: DET 14-8, PHI 18-6 (8-0 SU as home favorite, covers). Pace/ratings n/a. Rest n/a. No move: 36% vs 37c (Polymarket/Polymarket US 37c, Kalshi 37c) = -1c. No edge.",
+      "sources": [
+        "espn.com/nba/odds",
+        "coinstats.app/prediction-markets/odds/sports/pm-nba-det-phi-2026-12-10/",
+        "talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+        "covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+      ]
+    },
+    {
+      "id": "nba-lal",
+      "label": "NBA: Lakers ML vs Jazz (Doncic out)",
+      "market_slug": "nba-uta-lal-2026-12-10",
+      "outcome": "Lakers",
+      "starts_utc": "2026-12-11T03:00:00Z",
+      "prob": 0.685,
+      "ask_at_research": 0.69,
+      "bid_at_research": 0.68,
+      "liquidity_at_research": null,
+      "why": "Anchor: DraftKings LAL -248 / UTA +205, LAL -6.5, total 222.5 => LAL 68.5% no-vig (sportbusy consensus -218/+218 = 68.6%; opened -206). Luka Doncic OUT (calf contusion); Reaves not listed. Jazz: Jaren Jackson Jr, Mykhailiuk, Green OUT; Markkanen questionable (hand fracture). LAL 18-5 (8-2 home, 7-3 L10, +5.6 ppg diff); UTA 6-18 (5-5 L10, -5.3). UTA beat LAL in LA last month. Polymarket Lakers fell from 77c (covers, pre-news) to 69c: Luka news priced. No move: 68.5% vs 69c = -0.5c. No edge.",
+      "sources": [
+        "espn.com/nba/odds",
+        "sportbusy.com/games/nba/14746286-utah-jazz-at-los-angeles-lakers-2026-12-10/",
+        "talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+        "coinstats.app/prediction-markets/odds/sports/pm-nba-det-phi-2026-12-10/"
+      ]
+    },
+    {
+      "id": "nba-dal",
+      "label": "NBA: Mavericks ML vs Trail Blazers",
+      "market_slug": "nba-por-dal-2026-12-10",
+      "outcome": "Mavericks",
+      "starts_utc": "2026-12-11T01:00:00Z",
+      "prob": 0.522,
+      "ask_at_research": 0.53,
+      "bid_at_research": 0.52,
+      "liquidity_at_research": 158000,
+      "why": "Anchor: DraftKings DAL -119 / POR +101, DAL -1.5, total 225.5 => DAL 52.2% no-vig. Damian Lillard OUT (calf management, 6th straight game); POR worst 2-week half-court offense (covers). Records: POR 15-8, DAL 12-10. Covers' 46c Mavs price was stale; now Polymarket 53c, Kalshi 53c (coinstats 15:57 UTC). No move: 52% vs 53c = -1c. No edge.",
+      "sources": [
+        "espn.com/nba/odds",
+        "coinstats.app/prediction-markets/odds/sports/pm-nba-por-dal-2026-12-10/",
+        "covers.com/nba/moneyline-predictions-picks-dec-10-2026",
+        "talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+      ]
+    },
+    {
+      "id": "nba-mia",
+      "label": "NBA: Heat ML vs Cavaliers",
+      "market_slug": "nba-cle-mia-2026-12-10",
+      "outcome": "Heat",
+      "starts_utc": "2026-12-11T00:30:00Z",
+      "prob": 0.534,
+      "ask_at_research": 0.53,
+      "bid_at_research": 0.52,
+      "liquidity_at_research": 122000,
+      "why": "Anchor: DraftKings MIA -125 / CLE +106, MIA -1.5, total 235.5 => MIA 53.4% no-vig. Injuries: Giannis Antetokounmpo (MIA) questionable (toe); Evan Mobley (CLE) probable (toe). Records: MIA 14-8, CLE 10-13. If Giannis sits, the line moves to CLE; check status ~30 min before tip. No move: 53.4% vs 53c = +0.4c. No edge.",
+      "sources": [
+        "espn.com/nba/odds",
+        "coinstats.app/prediction-markets/odds/sports/pm-nba-cle-mia-2026-12-10/",
+        "talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+      ]
+    },
+    {
+      "id": "nba-min",
+      "label": "NBA: Timberwolves ML at Kings (Edwards out)",
+      "market_slug": "nba-min-sac-2026-12-10",
+      "outcome": "Timberwolves",
+      "starts_utc": "2026-12-11T03:00:00Z",
+      "prob": 0.77,
+      "ask_at_research": 0.79,
+      "bid_at_research": 0.77,
+      "liquidity_at_research": null,
+      "why": "Anchor: DraftKings MIN -408 / SAC +320, MIN -9.5, total 215.5 => MIN 77.1% no-vig (sportbusy -368/+368 opened -338). MIN without Anthony Edwards (knee arthroscopy), DiVincenzo, LaMelo Ball, J. Clark; McDaniels day-to-day. SAC 2-20 (1-9 L10, 6-game skid, -13.0 ppg diff) without LaVine. MIN 18-6, 8-2 road, 4-game win streak. Ask is Kalshi Yes 79c (Polymarket price not found; slug inferred). No move: 77% vs 79c = -2c. No edge.",
+      "sources": [
+        "espn.com/nba/odds",
+        "kalshi.com/matchups/nba/timberwolves-vs-kings",
+        "sportbusy.com/games/nba/14746287-minnesota-timberwolves-at-sacramento-kings-2026-12-10/",
+        "talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+      ]
+    },
+    {
+      "id": "nba-gsw",
+      "label": "NBA: Warriors ML vs Nuggets",
+      "market_slug": "nba-den-gsw-2026-12-10",
+      "outcome": "Warriors",
+      "starts_utc": "2026-12-11T03:00:00Z",
+      "prob": 0.496,
+      "ask_at_research": 0.5,
+      "bid_at_research": 0.49,
+      "liquidity_at_research": 105000,
+      "why": "Anchor: DraftKings DEN -111 / GSW -107, GSW -1.5, total 231.5 => GSW 49.6% no-vig. Curry back and not on the report; GSW 8-3 with Curry (covers). Jokic not listed; DEN out: Spencer Jones only. Records DEN 12-9, GSW 12-10. No move: 49.6% vs 50c = -0.4c. No edge.",
+      "sources": [
+        "espn.com/nba/odds",
+        "coinstats.app/prediction-markets/odds/sports/nba-den-gsw-2026-12-10/",
+        "covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+      ]
+    }
+  ],
+  "lifts": {
+    "nfl-ne|nfl-ne-under": 1.05
+  },
+  "notes": "No VALUE legs. Best: TNF Patriots +1c (33% vs 32c) and Under 39.5 +1c. All 13 NBA moneylines within 2c of DraftKings no-vig; big injury news (Doncic, Cunningham/Duren, Edwards, Lillard) already priced. Nothing logged to picks.csv. Paper only, never revenue. ~30 web lookups."
+}
