@@ -1,0 +1,126 @@
+{
+  "researched_at": "2026-12-12T17:45:00Z",
+  "method": "Gamma API and polymarket.com WebFetch refused again (PROVENANCE_REQUIRED, unattended run); coinstats NBA hub and constructed NBA game pages refused too. Prices: coinstats Polymarket/Kalshi game pages (NO-CAR, HOU-WAS, 15:54 UTC Dec 12), defirate (KC-CIN 9:45 ET Dec 12; LAR-SF Dec 11 23:11 ET), polymarkets.co.il mirror (Army-Navy, cached 05:02 UTC). NYG and GB asks are derived from the coinstats NFL hub consensus favourite % (not quoted). Asks are page prices, not verified order-book asks; bid = ask - 1c where not shown. Slugs from coinstats/defirate/mirror (nfl-*-2026-12-13, cfb-navy-army-2026-12-12; SNF slug is nfl-buf-gb-2026-12-14 per coinstats). Anchors: dimers.com consensus of 6 books (DK, Fanatics, FanDuel, BetMGM, Caesars, SugarHouse), 09:30 UTC Dec 12; Army-Navy from cleatz Dec 12 morning book lines. Quick no-vig check of the other Sunday games vs coinstats consensus, all within 1.5c: KC 57.0 vs 58, DEN 58.8 vs 59, CLE 61.0 vs 61, DET 81.0 vs 81, CHI 91.3 vs 92, PHI 58.1 vs 59, BAL 55.6 vs 56, LV 60.0 vs 60, SF 69.4 vs 70, SEA 78.8 vs 79, BUF 56.7 vs 57. NBA (8 games Dec 12) skipped: no Polymarket price source reachable; MIN -140/PHX +118 (DK) with Edwards, Ball, DiVincenzo out noted only. Tennis off-season, no liquid markets; skipped.",
+  "legs": [
+    {
+      "id": "nfl-no",
+      "label": "NFL: Saints ML at Panthers",
+      "market_slug": "nfl-no-car-2026-12-13",
+      "outcome": "Saints",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.32,
+      "ask_at_research": 0.31,
+      "bid_at_research": 0.30,
+      "liquidity_at_research": 163000,
+      "why": "Anchor: consensus NO +203 / CAR -243 => NO 31.8% no-vig (DK Dec 8 +212/-257 = 30.9%: small move toward NO). QB: Tyler Shough (shoulder) OUT, Spencer Rattler starts (1-14 career as starter; 2nd start since Wk13). Saints also OUT: RB CJ Donaldson, WR Barion Brown, CB Martin Emerson; K Charlie Smyth and DE Carl Granderson questionable. CAR: LB Patrick Jones out, TE Waller questionable; Bryce Young (foot) full practice; Horn, Moton, Legette on IR, Ekwonu PUP. Efficiency: CAR offense 9th EPA/play, defense 20th; CAR allows 4.8 ypc (4th-most) vs NO run game (200+ rush yds vs GB wk13); NO 21st EPA/rush D. Records NO 3-9, CAR 6-6; CAR 1-4 ATS at home, NO 4-1 ATS on road (small samples, weak); CAR won first meeting 20-17. Rest: both normal week; weather n/a (1pm Charlotte). Shough news was priced by Dec 8. +0.2 pt for the run-game matchup => 32% vs 31c (Polymarket; Polymarket US/Kalshi 30c). +1c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "coinstats.app/prediction-markets/odds/sports/pm-nfl-no-car-2026-12-13/",
+        "si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "teamrankings.com/nfl/matchup/saints-panthers-week-14-2026/injuries"
+      ]
+    },
+    {
+      "id": "nfl-was",
+      "label": "NFL: Commanders ML vs Texans",
+      "market_slug": "nfl-hou-was-2026-12-13",
+      "outcome": "Commanders",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.406,
+      "ask_at_research": 0.40,
+      "bid_at_research": 0.39,
+      "liquidity_at_research": 167000,
+      "why": "Anchor: consensus HOU -165 / WAS +135 => WAS 40.6% no-vig (FanDuel Dec 8 HOU -142/WAS +120 = 44.5%: moved ~4 pts to HOU). QB: Jayden Daniels (ankle/hand/elbow) cleared, no designation (Fri report); C.J. Stroud healthy. WAS OUT: DE Charles Omenihu, WR Luke McCaffrey, WR Antonio Williams; LB Magee questionable; CB Amik Robertson cleared. HOU: Hunter, Remigio, Boutte, Ersery questionable midweek (final status n/a). Efficiency: HOU 9th EPA, 7th opp success rate; WAS 19th EPA, 27th opp success rate; WAS allows red-zone TD ~70% (2nd-worst). Records HOU 5-7, WAS 5-6-1; HOU lost SNF at PIT wk13, WAS lost to TEN. Rest normal; weather n/a. Move to HOU happened despite Daniels clearing, so the market rates HOU's metrics; no reason to fade it. 40.6% vs 40c (Polymarket; Polymarket US 39c). +0.6c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "coinstats.app/prediction-markets/odds/sports/pm-nfl-hou-was-2026-12-13/",
+        "si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g",
+        "si.com/nfl/commanders/onsi/commanders-texans-final-injury-report-week-14",
+        "hogshaven.com/washington-commanders-injuries/461493/commanders-texans-friday-injury-report-jayden-daniels-amik-robertson-charles-omenihu-luke-mccaffrey"
+      ]
+    },
+    {
+      "id": "nfl-cin",
+      "label": "NFL: Bengals ML vs Chiefs",
+      "market_slug": "nfl-kc-cin-2026-12-13",
+      "outcome": "Bengals",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.43,
+      "ask_at_research": 0.43,
+      "bid_at_research": 0.42,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus KC -146 / CIN +123 => CIN 43.0% no-vig (spread KC -2.5, total 48.5). Injuries: Joe Burrow and Tee Higgins full practice Friday, no designation; KC report n/a. Records KC 9-3, CIN 8-4 (CIN home). EPA/efficiency n/a (defirate page truncated). Market ladder: KC by 3+ 52c, Over 48.5 50c, consistent with books. Rest normal; weather n/a. No move: 43% vs 43c (Polymarket; Polymarket US 42.8c). 0c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/kansas-city-vs-cincinnati-12-13-2026/"
+      ]
+    },
+    {
+      "id": "nfl-lar",
+      "label": "NFL: Rams ML at 49ers",
+      "market_slug": "nfl-la-sf-2026-12-13",
+      "outcome": "Rams",
+      "starts_utc": "2026-12-13T21:25:00Z",
+      "prob": 0.306,
+      "ask_at_research": 0.31,
+      "bid_at_research": 0.30,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus LAR +213 / SF -263 => LAR 30.6% no-vig (SF -5.5, total 46.5). SF 11-1, 5 straight wins; Brock Purdy back from ankle injury, 308 yds 4 TD in 33-23 win over NYG. LAR 7-5. Rams injuries/EPA n/a (page truncated). Divisional road game; weather n/a (Santa Clara). Purdy return already in the line. 30.6% vs 31c (Polymarket; Polymarket US 30.5c, Dec 11 late). -0.4c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/los-angeles-rams-vs-san-francisco-12-13-2026/"
+      ]
+    },
+    {
+      "id": "nfl-nyg",
+      "label": "NFL: Giants ML at Seahawks",
+      "market_slug": "nfl-nyg-sea-2026-12-13",
+      "outcome": "Giants",
+      "starts_utc": "2026-12-13T21:25:00Z",
+      "prob": 0.212,
+      "ask_at_research": 0.22,
+      "bid_at_research": 0.21,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus NYG +353 / SEA -459 => NYG 21.2% no-vig. NYG lost 33-23 at SF last week (Purdy 4 TD). Injuries, EPA, rest n/a (not researched in depth: no sign of edge at the anchor). Ask derived from coinstats consensus SEA 79% (not quoted). -0.8c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "coinstats.app/prediction-markets/odds/sports/nfl/"
+      ]
+    },
+    {
+      "id": "nfl-gb",
+      "label": "NFL SNF: Packers ML vs Bills",
+      "market_slug": "nfl-buf-gb-2026-12-14",
+      "outcome": "Packers",
+      "starts_utc": "2026-12-14T01:20:00Z",
+      "prob": 0.433,
+      "ask_at_research": 0.44,
+      "bid_at_research": 0.43,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus BUF -145 / GB +121 => GB 43.3% no-vig. GB beat NO in wk13. Injuries, EPA, weather (Green Bay, December night: check wind for totals) n/a: not researched in depth, no sign of edge at the anchor. Ask derived from coinstats consensus BUF 57% (not quoted); coinstats dates the slug Dec 14 (UTC). -0.7c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "coinstats.app/prediction-markets/odds/sports/nfl/"
+      ]
+    },
+    {
+      "id": "cfb-army",
+      "label": "CFB: Army ML vs Navy (MetLife)",
+      "market_slug": "cfb-navy-army-2026-12-12",
+      "outcome": "Army",
+      "starts_utc": "2026-12-12T20:00:00Z",
+      "prob": 0.43,
+      "ask_at_research": 0.42,
+      "bid_at_research": 0.41,
+      "liquidity_at_research": 1200000,
+      "why": "Anchor: Navy -143 (BetRivers) / Army +126 (FanDuel, Caesars) => Army 42.9% no-vig; spread opened Navy +1.5, now Navy -2.5/-3 (4-pt move to Navy; cause n/a), total 40.5 -> 36.5-37.5; 63% of ML handle on Navy. Navy QB Jackson Gutierrez: 1,571 rush yds, 23 rush TD, 1,095 pass yds 10 TD 2 INT. Army QB/injuries n/a. Stats: Army 30.1 ppg / 23.2 allowed, 311.5 rush ypg (5.9 ypc), allows 171.7; Navy 29.9 / 30.4 allowed, 299.5 rush ypg, allows 126.8; Navy 39th net success rate (Army 74th), 32nd EPA/pass. Navy 11 fumbles lost vs Army 1 (luck, discounted). Army 6-5, Navy 5-6; Navy won last 2 meetings; H2H Under 7-3. Weather 45F, wind 5 mph (gusts 12), <10% rain: no total adjustment. Army's better scoring defense vs Navy's better efficiency roughly cancel. +0.1 => 43% vs 42c (Polymarket mirror: Navy 58-59c / Army 42c, cached 05:02 UTC). +1c, no edge.",
+      "sources": [
+        "cleatz.com/army-navy-2026-betting-preview/",
+        "si.com/betting/navy-vs-army-prediction-odds-and-key-players-for-college-football-week-15-2026",
+        "polymarkets.co.il/en/market/cfb-navy-army-2026-12-12/"
+      ]
+    }
+  ],
+  "lifts": {},
+  "notes": "No VALUE legs. Best: Saints +1c (32% vs 31c; Rattler starts, Shough out, priced) and Army +1c (43% vs 42c). Every Sunday NFL moneyline within 1.5c of the 6-book no-vig consensus. NBA skipped (no reachable Polymarket prices). No same-game pairs, so lifts empty. Nothing logged to picks.csv. Paper only, never revenue. ~36 web lookups."
+}
