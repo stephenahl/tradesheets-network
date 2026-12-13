@@ -1,0 +1,156 @@
+{
+  "researched_at": "2026-12-13T16:30:00Z",
+  "method": "Gamma API and coinstats WebFetch refused again (PROVENANCE_REQUIRED, unattended run); polymarket.com NBA games page showed no active markets (stale). Prices: defirate game pages (Polymarket international / Polymarket US / Kalshi quotes, Dec 12 11:45 ET to 22:45 ET), polymarkets.co.il mirror for NBA (cached Dec 12 ~22:00 UTC). Asks are page prices, not verified order-book asks; bid = ask - 1c where not shown; liquidity null where the page shows none. NFL slugs follow the nfl-<away>-<home>-<date> pattern seen on coinstats yesterday; the PIT-JAX slug is unverified (could be dated 2026-12-15 UTC). Anchors: dimers.com 6-book consensus (DK, Fanatics, FanDuel, BetMGM, Caesars, SugarHouse), 07:33 ET Dec 13; BOS-BKN from legz best odds (Unibet/Dabble only, weak). Quick no-vig check of games not researched in depth vs yesterday's Polymarket hub: DEN 59.6 vs 59, CLE 60.4 vs 61, DET 81.8 vs 81, CHI ~93.6 vs 92, SF 69.3 vs 70, SEA 79.0 vs 79: all within 2c, the Dolphins +1038 tail is too thin to trust. Tennis off-season, no liquid markets. 4 other Sunday NBA games and Monday's 11 skipped: no Polymarket price source found within the lookup budget.",
+  "legs": [
+    {
+      "id": "nfl-pit",
+      "label": "NFL MNF: Steelers ML at Jaguars",
+      "market_slug": "nfl-pit-jax-2026-12-14",
+      "outcome": "Steelers",
+      "starts_utc": "2026-12-15T01:15:00Z",
+      "prob": 0.285,
+      "ask_at_research": 0.28,
+      "bid_at_research": 0.27,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus PIT +242 / JAX -302 => PIT 28.0% no-vig (JAX -6.5, total fell 42.5 -> 38.5). QB: Mason Rudolph starts, 2-0 in his starts (wins vs DEN, HOU; PIT D allowed 15 pts in those 2). JAX QB Lawrence healthy but 3 INT / 4 turnovers last week. Injuries: PIT OUT OLB Jack Sawyer, CB Brandin Echols, CB Donte Kent (PUP); RB Rico Dowdle questionable (illness); TE Darnell Washington DNP Thu. JAX OL: RT Anton Harrison and LT Walker Little out for season, Cole Van Lanen (knee) hurt => 4th/5th-string tackles (Mekari/Faalele) vs PIT 7th in sacks; TE Brenton Strange cleared concussion protocol. Records 8-4 each; PIT covered 13 of last 20 (weak). EPA: both defenses top-tier per covers (no figures). Weather Jacksonville: 85% rain, wind ~12 mph gusting 23, 36% thunderstorms => low total, slightly more variance for the dog (already in the 38.5 total). PIT pass rush vs JAX backup tackles +1, PIT CB depth -0.5 => 28.5% vs 28c (Polymarket; Polymarket US 27.5c, Kalshi 28c). +0.5c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/pittsburgh-vs-jacksonville-12-14-2026/",
+        "covers.com/nfl/steelers-vs-jaguars-picks-odds-dec-14-2026",
+        "sports.yahoo.com/nfl/articles/steelers-week-14-final-injury-215046188.html"
+      ]
+    },
+    {
+      "id": "nfl-gb",
+      "label": "NFL SNF: Packers ML vs Bills",
+      "market_slug": "nfl-buf-gb-2026-12-14",
+      "outcome": "Packers",
+      "starts_utc": "2026-12-14T01:20:00Z",
+      "prob": 0.44,
+      "ask_at_research": 0.44,
+      "bid_at_research": 0.43,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus BUF -145 / GB +121 => GB 43.3% no-vig (BUF -2.5, total 49.5-50.5; unchanged from yesterday). QBs Allen and Love healthy; Allen 16 TD / 12 INT, picked off in 6 straight games vs GB 2nd in INTs (16). Injuries: BUF EDGE Greg Rousseau OUT (knee); Keon Coleman, Terrel Bernard, T.J. Sanders questionable; Josh Palmer IR. GB OL Aaron Banks, Kevin Zeitler, Mekhi Becton questionable, RB MarShawn Lloyd questionable. Efficiency: BUF #1 EPA/rush, 13th def EPA/play; GB last in EPA/rush, 9th def EPA/play, 8th EPA/pass. Records BUF 10-2 (lost to NE as 8.5-pt fav wk13), GB 7-5 (lost to LAR). Trends: GB 4-2 ATS as dog, 8-4 Under (weak). Weather Green Bay night: n/a (not looked up; matters for total only). Rousseau out vs GB's banged-up OL +0.7 => 44% vs 44c (Polymarket; Polymarket US 43.3c). 0c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/buffalo-vs-green-bay-12-13-2026/",
+        "si.com/betting/bills-vs-packers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+      ]
+    },
+    {
+      "id": "nfl-cin",
+      "label": "NFL: Bengals ML vs Chiefs",
+      "market_slug": "nfl-kc-cin-2026-12-13",
+      "outcome": "Bengals",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.436,
+      "ask_at_research": 0.43,
+      "bid_at_research": 0.42,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus KC -142 / CIN +120 => CIN 43.6% no-vig (was 43.0% yesterday: small move to CIN). Tee Higgins confirmed playing (returns after 2 missed games, hamstring); Burrow full practice. KC injuries n/a. Records KC 9-3, CIN 8-4 (home). EPA n/a. Ask is yesterday's defirate quote (43c Polymarket, 42.8c Polymarket US), not refreshed. Higgins news is in the move. 43.6% vs 43c => +0.6c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/kansas-city-vs-cincinnati-12-13-2026/",
+        "sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-14-schedule-inactives-highlights-stats-where-to-watch-140341940.html"
+      ]
+    },
+    {
+      "id": "nfl-ind",
+      "label": "NFL: Colts ML at Eagles",
+      "market_slug": "nfl-ind-phi-2026-12-13",
+      "outcome": "Colts",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.425,
+      "ask_at_research": 0.42,
+      "bid_at_research": 0.41,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus IND +126 / PHI -150 => IND 42.4% no-vig (PHI -2.5/-3, total 42.5). Records IND 3-9, PHI 4-8. Run game: Jonathan Taylor 133 rush yds last game; PHI allowed 174 rush yds to ARI in a 39-38 loss => IND run game vs soft PHI run D, small +. Injuries and QB status n/a (no report found within budget). EPA n/a. Rest normal; weather n/a. +0.1 => 42.5% vs 42c (Polymarket; Polymarket US 41.3c). +0.5c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/indianapolis-vs-philadelphia-12-13-2026/"
+      ]
+    },
+    {
+      "id": "nfl-tb",
+      "label": "NFL: Buccaneers ML at Ravens",
+      "market_slug": "nfl-tb-bal-2026-12-13",
+      "outcome": "Buccaneers",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.447,
+      "ask_at_research": 0.45,
+      "bid_at_research": 0.44,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus TB +115 / BAL -136 => TB 44.7% no-vig (BAL -2.5, total 43.5). Injuries: BAL without pass rusher Trey Hendrickson; TB S Antoine Winfield Jr. OUT. Both 4-8. QB/EPA n/a. Both injuries were known by Saturday and roughly offset. 44.7% vs 45c (Polymarket; Polymarket US 44.5c). -0.3c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/tampa-bay-vs-baltimore-12-13-2026/"
+      ]
+    },
+    {
+      "id": "nfl-lac",
+      "label": "NFL: Chargers ML at Raiders",
+      "market_slug": "nfl-lac-lv-2026-12-13",
+      "outcome": "Chargers",
+      "starts_utc": "2026-12-13T21:05:00Z",
+      "prob": 0.398,
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.40,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus LAC +141 / LV -168 => LAC 39.8% no-vig (LV -3/-3.5, total 43.5). Herbert back from concussion protocol (LAC scored 12 vs TB in his return); OC Mike McDaniel replaced by Shane Day. LV QB appears to be Fernando Mendoza (props). Records per defirate LAC 1-11 (looks off; unverified), LV 5-7. EPA/injuries n/a. 39.8% vs 41c (Polymarket; Polymarket US 39.3c). -1.2c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "defirate.com/odds/nfl/los-angeles-chargers-vs-las-vegas-12-13-2026/"
+      ]
+    },
+    {
+      "id": "nfl-no",
+      "label": "NFL: Saints ML at Panthers",
+      "market_slug": "nfl-no-car-2026-12-13",
+      "outcome": "Saints",
+      "starts_utc": "2026-12-13T18:00:00Z",
+      "prob": 0.311,
+      "ask_at_research": 0.31,
+      "bid_at_research": 0.30,
+      "liquidity_at_research": 163000,
+      "why": "Refresh of yesterday's leg. Anchor now NO +211 / CAR -257 => NO 30.9% no-vig (31.8% yesterday: drifted back toward CAR). Spencer Rattler starts for injured Tyler Shough; NO also without RB Donaldson, WR Barion Brown, CB Emerson. CAR allows 4.8 ypc vs NO run game (+0.2). Ask is yesterday's coinstats quote (31c), not refreshed. 31.1% vs 31c, no edge.",
+      "sources": [
+        "dimers.com/nfl/odds",
+        "coinstats.app/prediction-markets/odds/sports/pm-nfl-no-car-2026-12-13/"
+      ]
+    },
+    {
+      "id": "nba-bkn",
+      "label": "NBA: Nets ML vs Celtics",
+      "market_slug": "nba-bos-bkn-2026-12-13",
+      "outcome": "Nets",
+      "starts_utc": "2026-12-13T20:00:00Z",
+      "prob": 0.27,
+      "ask_at_research": 0.27,
+      "bid_at_research": 0.26,
+      "liquidity_at_research": 34900,
+      "why": "Anchor (weak, 2 books): BOS 1.35 (Dabble) / BKN 3.50 (Unibet) => BKN 27.8% no-vig; total 212.5. Records BOS 16-8 (W4), BKN 8-15 (W3). Margin BOS +8.6 (102.7 allowed: elite D) vs BKN -5.6. H2H BOS 4 of last 5. Injuries n/a (legz list is a placeholder), back-to-back/rest n/a, ratings and pace n/a. Weak anchor + no injury info => trimmed 0.8 toward market: 27% vs 27c (mirror: 73/27 box, 74/27 trade panel, no visible bid). 0c, no edge.",
+      "sources": [
+        "legz.com.au/nba/matches/5628/boston-celtics-v-brooklyn-nets",
+        "polymarkets.co.il/en/market/nba-bos-bkn-2026-12-13/"
+      ]
+    },
+    {
+      "id": "nba-tor",
+      "label": "NBA: Raptors ML at Thunder",
+      "market_slug": "nba-tor-okc-2026-12-13",
+      "outcome": "Raptors",
+      "starts_utc": "2026-12-13T20:30:00Z",
+      "prob": 0.37,
+      "ask_at_research": 0.37,
+      "bid_at_research": 0.36,
+      "liquidity_at_research": 2700000,
+      "why": "No sportsbook anchor found (legz odds blank). Records TOR 10-13 (W2), OKC 12-12 (W1). Margins OKC +2.4 (113.1/110.7), TOR +1.6 (113.4/111.8); with ~2.5 pts home court => OKC by ~3.3 => roughly 61-62% OKC, consistent with the 63-64c market. Injuries n/a (SGA props listed at 29.5, so he appears active), rest/back-to-back n/a. Without an anchor or injury report there is no basis to move off the market: 37% vs 37c. 0c, no edge.",
+      "sources": [
+        "legz.com.au/nba/matches/5629/toronto-raptors-v-oklahoma-city-thunder",
+        "polymarkets.co.il/en/market/nba-tor-okc-2026-12-13/"
+      ]
+    }
+  ],
+  "lifts": {},
+  "notes": "No VALUE legs. Every price within 1.2c of the 6-book no-vig consensus. Strongest lean: Bengals +0.6c (43.6% vs 43c; line moved toward CIN with Higgins back) and Steelers +0.5c (28.5% vs 28c; PIT pass rush vs JAX 4th/5th-string tackles, rain). No same-game pairs, so lifts empty. Nothing logged to picks.csv. Paper only, never revenue. ~37 web lookups."
+}
