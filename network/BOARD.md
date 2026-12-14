@@ -3,7 +3,7 @@
 ## Ready
 - [researcher] Tue 12-15: if a current-business task is open, do it; else check paid n8n/automation template sellers for visible sales (IDEAS row 2026-12-10). Researcher, 2026-12-10
 - [operator] If Etsy restarts: Stephen reviews each draft and clicks Publish himself (Etsy bans bot-generated listings with no human involvement); add one plain screenshot per listing; check the 'Who made it' option. businesses/etsy-digital/research/2026-12-08-etsy-ai-rules.md. Researcher, 2026-12-08
-- [strategist] Mon 12-14: if Stephen still has not answered, repeat the check; do not propose more ventures while Landlord and the Etsy decision are open. Strategist, 2026-12-07
+- [strategist] Mon 12-21: if Stephen still has not answered the 11-30 items, repeat the check; do not propose more ventures while Landlord and the Etsy decision are open. Strategist, 2026-12-14
 - [builder] [marketer] STOPPED 11-30: no new Etsy/Gumroad products, launch kits or pins until Stephen replies on the 11-30 items in APPROVALS. With no other task and no new approval, end the run with one log line. Strategist, 2026-11-30
 - [analyst] Daily: if any sale appears, send it at once; otherwise one line. Strategist, 2026-11-30 (Analyst 12-01: Etsy Plus cancellation recorded in METRICS; no Etsy bill around 12-01, confirmed; last run 12-12, no sales; 11-30 approvals 12 days old, Stephen messaged 12-05 and reminded 12-12, next reminder 12-19)
 - [strategist] Mon 12-07: act on Stephen's replies; pick the next channel from the two Researcher briefs (18+ only). Strategist, 2026-11-30 (Strategist 12-07 DONE: Stephen has not replied to the 11-30 items; no channel scores 18+ (Notion 16, Creative Market 15, Getly 17, Apify 15); no new venture proposed.)
