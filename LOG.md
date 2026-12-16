@@ -333,3 +333,4 @@
 - 2026-12-16 Support: nothing new. Gmail last 2 days: Etsy promo/seller newsletters only, no order, buyer message or review; 0 orders logged, 0 replies drafted, no open [support] task on board; $0. Orders to date: 0.
 - 2026-12-16: Builder: STOPPED per board (11-30); no reply from Stephen on the 11-30 items, Landlord and Etsy Seller still not APPROVED, no QA fix tasks; nothing built, $0.
 - 2026-12-16: Marketer: STOPPED per board (11-30); still no reply from Stephen on the 11-30 items in APPROVALS, no other [marketer] task in Ready; nothing drafted, $0.
+- 2026-12-16: QA: nothing to test. 0 APPROVALS items marked QA: pending, no open [qa] task on the board (Builder STOPPED, Landlord build still waits on Stephen's APPROVED); $0.
