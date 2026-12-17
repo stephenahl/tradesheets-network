@@ -1,0 +1,117 @@
+{
+  "researched_at": "2026-12-17T17:45:00Z",
+  "method": "Gamma API refused again (PROVENANCE_REQUIRED, unattended run). Prices: defirate TNF page (Polymarket / Polymarket US / Kalshi, Dec 17 07:25-08:03 ET) and polymarkets.co.il mirror pages for CFB and NBA (no update time shown; treated as Dec 17 morning). Mirror slugs: cfb-ind-byu-2026-12-18, cfb-cin-ala-2026-12-18, cfb-uconn-flatl-2026-12-18, nba-atl-den-2026-12-17, nba-dal-phi-2026-12-17, nba-por-ind-2026-12-17. The TNF slug follows the nfl-<away>-<home>-<date> pattern and is unverified. Asks are page prices, not verified order-book asks; per-market liquidity is not shown anywhere, so liquidity is null and combo.mjs --offline marks every leg 'thin book' until the Mac run pulls live books. Anchors: TNF 4-book ML consensus (FanDuel, DraftKings, BetRivers, Fanatics, Dec 15 via rg.org) and 5-book totals; Indiana-BYU dimers current line 10:46 ET Dec 17 plus Novig exchange; NBA from legz best-price only (weak anchor). Quick checks not given legs: Alabama 86c vs ~84.5% no-vig (FanDuel -649/+470, Dec 12; Cincinnati 14-15c vs 15.5%), UConn 52c vs ~52% (books moved from UConn -194 to about -115), all within 1.5c. Skipped: POR-IND (no anchor found within budget), Friday-night NBA (starts after the 30-hour window), tennis (off-season).",
+  "legs": [
+    {
+      "id": "nfl-lac",
+      "label": "NFL TNF: Chargers ML vs 49ers",
+      "market_slug": "nfl-sf-lac-2026-12-17",
+      "outcome": "Chargers",
+      "starts_utc": "2026-12-18T01:15:00Z",
+      "prob": 0.15,
+      "ask_at_research": 0.16,
+      "bid_at_research": 0.15,
+      "liquidity_at_research": null,
+      "why": "Anchor: FD -833/+570, DK -667/+494, BetRivers -833/+540, Fanatics -769/+525 => LAC 15.2% no-vig avg (spread opened SF -12.5, now -10.5/-11.5 after LAC's 41-18 win at LV). QBs: Purdy (29 TD / 5 INT) vs Herbert (11 TD / 14 INT, 44 sacks taken). Injuries: LAC OUT LB Daiyan Henley, RB Kimani Vidal; WR Tre' Harris Q (DNP Wed), S Derwin James Q (limited). SF OUT CB1 Deommodore Lenoir (knee) => LAC WRs face CB2/CB3, small +; Mike Evans, Deebo Samuel, Greenlaw, G Puni Q (limited). Efficiency: SF #1 offensive EPA/play, 10th defensive EPA/play, #1 net yards/play; LAC tied 24th net yards/play, 2nd-most sacks allowed, 27th home 3rd-down rate, 0-6 at home, 2-11. Both teams on a short week; SoFi indoor (weather n/a). Trends: SF 10-3 ATS, LAC 2-10-1 ATS (weak). Interim OC after McDaniel fired. Lenoir out +0.5 vs SF pass rush vs LAC protection -0.7 => 15.0% vs 16c (Polymarket; Polymarket US 15.5c, Kalshi 16c). -1c, no edge; SF side 85c vs 84.8% also no edge.",
+      "sources": [
+        "rg.org/news/football/49ers-vs-chargers-odds-thursday-night-football-picks-best-bets-december-17-2026",
+        "defirate.com/odds/nfl/san-francisco-vs-los-angeles-chargers-12-17-2026/",
+        "chargers.com/news/49ers-injury-report-derwin-james-week-15",
+        "covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026",
+        "si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
+      ]
+    },
+    {
+      "id": "nfl-under",
+      "label": "NFL TNF: Under 49.5 (SF at LAC)",
+      "market_slug": "nfl-sf-lac-2026-12-17-total-49pt5",
+      "outcome": "Under",
+      "starts_utc": "2026-12-18T01:15:00Z",
+      "prob": 0.495,
+      "ask_at_research": 0.46,
+      "bid_at_research": null,
+      "liquidity_at_research": null,
+      "why": "LEAN, PRICE UNVERIFIED. Anchor: 49.5 at FD -110/-110, DK O-116/U-104, BetRivers -110/-110, LetsBet O-114/U-105 (Fanatics 50 -111/-111) => Under 49.2% no-vig. Polymarket US and Kalshi both quote Over 49.5 at 55.5-56c (defirate 07:25 ET), implying the Under around 45-46c; no Under ask or international Polymarket total price was shown, and the totals slug is a guess. Stats: SF and LAC rank 3rd and 6th in run-play rate (clock runs if SF leads), only 4 LAC games reached 50 this season, Under 7-6 in their games; against that, SF #1 offense and LAC scored a season-high 41 last week; indoor, no weather. Squawka model total 46.0, dimers projected 49-50. +0.3 => 49.5% vs ~46c: about +3.5c IF the live Under ask is really 46c. Not logged: no verified ask, no liquidity. Check live on the Mac.",
+      "sources": [
+        "rg.org/news/football/49ers-vs-chargers-odds-thursday-night-football-picks-best-bets-december-17-2026",
+        "defirate.com/odds/nfl/san-francisco-vs-los-angeles-chargers-12-17-2026/",
+        "covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026",
+        "squawka.com/us/markets/event/nfl-los-angeles-chargers-vs-san-francisco-49ers-2026-12-18/"
+      ]
+    },
+    {
+      "id": "cfb-byu",
+      "label": "CFP R1: BYU ML vs Indiana",
+      "market_slug": "cfb-ind-byu-2026-12-18",
+      "outcome": "BYU",
+      "starts_utc": "2026-12-19T01:00:00Z",
+      "prob": 0.515,
+      "ask_at_research": 0.49,
+      "bid_at_research": 0.48,
+      "liquidity_at_research": null,
+      "why": "Anchor: IND +108 / BYU -111 (dimers, 10:46 ET Dec 17) => BYU 52.3% no-vig; Novig exchange BYU 53c / IND 48c; opened BYU -126 / IND +106 (FanDuel Dec 8): drifting toward Indiana. QBs: BYU Bear Bachmeier (17 TD vs 18 turnover-worthy plays, BYU 55th pass success rate); IND Josh Hoover, throwing shoulder improved but not confirmed 100%. Indiana RBs Beebe (1,012 yds), Richard (877) and Martin all healthy after two weeks off vs BYU run D 84th in EPA/rush, 77th rush success => + IND. Indiana defense #2 SP+, 18.8% havoc. Net adj EPA/play IND 10th, BYU 14th. Records IND 11-2, BYU 10-2 (7-0 home; close calls vs UCF, Utah, Kansas late). Injuries/opt-outs: none reported (n/a beyond IND RB returns). Weather Provo: mid-30s F at kickoff, wind 3 mph, 10% snow; grass-freeze concern dismissed by CFP. Trends IND 3-7 ATS last 10, BYU 2-4 ATS last 6 (weak). IND run game vs BYU run D -0.8 => 51.5% vs 49c (mirror 'Buy No 49c'; IND 51-52c). +2.5c, below the 3c bar. Strongest lean of the day.",
+      "sources": [
+        "dimers.com/cfb/predictions/2026_16_byu_ind",
+        "polymarkets.co.il/en/market/cfb-ind-byu-2026-12-18/",
+        "si.com/betting/indiana-vs-byu-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026",
+        "covers.com/ncaaf/indiana-vs-byu-prediction-picks-odds-early-leans-cfp-first-round-2026",
+        "kutv.com/sports/no-8-indiana-hopes-3-healthy-backs-give-ground-game-jolt-in-playoff-opener-at-no-1-byu",
+        "deseret.com/sports/2026/12/14/byu-football-indiana-cfp-cougars-hoosiers-friday-game-stadium-grass-weather"
+      ]
+    },
+    {
+      "id": "cfb-fau",
+      "label": "Boca Raton Bowl: Florida Atlantic ML vs UConn",
+      "market_slug": "cfb-uconn-flatl-2026-12-18",
+      "outcome": "Florida Atlantic",
+      "starts_utc": "2026-12-18T16:00:00Z",
+      "prob": 0.49,
+      "ask_at_research": 0.48,
+      "bid_at_research": 0.47,
+      "liquidity_at_research": null,
+      "why": "Anchor: UConn -111/-119, FAU +108/+103 (pickswise, 2 books) => FAU ~48% no-vig; opened UConn -194 / -6.5 (FanDuel Dec 12), big move to FAU (cause not found: opt-outs n/a). Records UConn 7-5 (W at WYO, ODU, JMU; L UNC, AFA), FAU 8-4 (W ECU, USF, UTSA; L Tulsa, UNT). FAU 38.3 ppg / 320.6 pass ypg but allows 31.9 ppg, 456.8 ypg; UConn 32.3 ppg, 197.9 rush ypg, allows 24.4. FAU home field (Boca Raton is FAU's stadium) +. Injuries/opt-outs/coaching n/a within budget; weather n/a. Home field +1 => 49% vs 48c. +1c, no edge; unexplained line move makes this weak.",
+      "sources": [
+        "pickswise.com/college-football/games/florida-atlantic-uconn-college-football-2026-12-18-1100/",
+        "polymarkets.co.il/en/market/cfb-uconn-flatl-2026-12-18/",
+        "fanduel.com/research/college-football-bowl-schedule-odds-every-game"
+      ]
+    },
+    {
+      "id": "nba-den",
+      "label": "NBA: Nuggets ML vs Hawks",
+      "market_slug": "nba-atl-den-2026-12-17",
+      "outcome": "Nuggets",
+      "starts_utc": "2026-12-18T02:00:00Z",
+      "prob": 0.64,
+      "ask_at_research": 0.62,
+      "bid_at_research": 0.61,
+      "liquidity_at_research": null,
+      "why": "Anchor (weak): best prices DEN 1.56 / ATL 3.05 (legz, PointsBet/Betr, early Dec 17) => DEN ~66% normalized; best-of-books overstates the favorite slightly. Total 232.5. Injuries: ATL OUT Jalen Johnson (ankle), CJ McCollum (calf), Mouhamed Gueye, Asa Newell, Henri Veesaar; DEN OUT Spencer Jones. Jokic was ejected vs Portland two days ago; no league action announced at writing => suspension risk not resolved, which may be why Polymarket sits ~4c under the books. Form last 5: ATL 2-3 (110.0 for / 114.8 against), DEN 3-2 (118.4 / 119.4). Season margin ATL +2.0, DEN -0.8. Rest: ATL 2 days, DEN 1. Altitude home edge for DEN. Jokic uncertainty -2 => 64% vs 62c. +2c, below the bar; re-check Jokic before tip (if he plays and the price is still 62c, it's about +4c).",
+      "sources": [
+        "legz.com.au/nba/matches/5662/atlanta-hawks-v-denver-nuggets",
+        "sportsmole.co.uk/basketball/denver-nuggets/preview/atlanta-hawks-vs-denver-nuggets-player-props-injury-report-and-prediction--nba_611286.html",
+        "polymarkets.co.il/en/predictions/nba-2026/"
+      ]
+    },
+    {
+      "id": "nba-dal",
+      "label": "NBA: Mavericks ML at 76ers",
+      "market_slug": "nba-dal-phi-2026-12-17",
+      "outcome": "Mavericks",
+      "starts_utc": "2026-12-18T00:00:00Z",
+      "prob": 0.285,
+      "ask_at_research": 0.27,
+      "bid_at_research": 0.26,
+      "liquidity_at_research": null,
+      "why": "Anchor (weak): best prices PHI 1.44 / DAL 3.50 (legz, PointsBet/TAB) => DAL ~29% normalized. Form: DAL W3, PHI L4. Season margin DAL +1.5 (113.4/111.9), PHI -1.0 (111.3/112.3), yet records PHI 18-9 vs DAL 15-10. Injuries n/a (legz report is a placeholder error; no reliable report found within budget). Rest, ratings, last 10 n/a. No adjustment beyond rounding the weak anchor down: 28.5% vs 27c. +1.5c, no edge.",
+      "sources": [
+        "legz.com.au/nba/matches/5661/dallas-mavericks-v-philadelphia-76ers",
+        "polymarkets.co.il/en/predictions/nba-2026/"
+      ]
+    }
+  ],
+  "lifts": {
+    "nfl-lac|nfl-under": 0.9
+  },
+  "notes": "No VALUE legs. Strongest lean: BYU ML +2.5c (51.5% vs 49c; anchor 52.3%, shaded toward Indiana for its healthy run game vs BYU's 84th-ranked run D). Watch on the Mac: TNF Under 49.5 (fair 49.5%, Polymarket US Over 55.5c implies Under ~46c, ask unverified) and Nuggets ML (62c vs ~66% books, pending Jokic suspension news). Lift LAC|Under 0.9: an LAC upset usually needs points. Nothing logged to picks.csv. Paper only, never revenue. ~40 web lookups."
+}
