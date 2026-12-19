@@ -1,0 +1,124 @@
+{
+  "researched_at": "2026-12-19T15:58:00Z",
+  "method": "Gamma API worked this run: slugs, bid/ask and liquidity are live Polymarket quotes from about 15:50-15:57 UTC Dec 19 (for outcome index 1, ask = 1 - bestBid). Anchors: optimal-bet multi-book pages incl. Pinnacle/Circa/BookMaker (SEA-PHI 10:57 AM ET today, JAX-HOU 8:41 AM ET, CHI-BUF 4:18 PM ET Dec 18); one-line anchors for both CFP games (thespread) and the NBA (FanDuel). Quick checks, not given legs: Iowa 37c vs 36.3% no-vig (7 books; starts 17:00 UTC), and bet365 lines from Dec 18 AM vs Polymarket: CLE-NYG, BAL-PIT, IND-TEN, ATL-WAS, MIA-GB, DAL-LAR, DET-MIN, NYJ-ARI, DEN-LV all within about 2c (largest: MIA +2.2c, 13.2% vs 11c on that stale line). CIN-CAR moneyline on that page was garbled, not checked. Not priced: NO-TB (quote cut off), POR-CHA, LAL-DEN and the Dec 20 NBA games (no book moneyline found), FCS semifinals. Tennis not searched this run.",
+  "legs": [
+    {
+      "id": "nfl-chi",
+      "label": "NFL: Bears ML at Bills",
+      "market_slug": "nfl-chi-buf-2026-12-20",
+      "outcome": "Bears",
+      "starts_utc": "2026-12-20T01:20:00Z",
+      "prob": 0.395,
+      "ask_at_research": 0.38,
+      "bid_at_research": 0.37,
+      "liquidity_at_research": 629752,
+      "why": "Anchor: Pinnacle +144/-163, Circa +145/-165, BookMaker +146/-167 => CHI 39.7-39.8% no-vig, but those quotes are from 4:18 PM ET Dec 18. A Dec 19 5:10 AM ET page still had book fair value at BUF 60%. Opened BUF -2.5, now -3; 78% of money on BUF. QBs: Williams (finger brace, 50.8% completions last two games, QBR 72.9 to 59.4) vs Allen (64.4%). Injuries: CHI OUT TE Loveland, TE Kmet (IR), OL Trapilo, DBs Cam Lewis and Phillips, S Bryant Q; BUF OUT TE Latu, Rousseau Q. Matchup: BUF #2 rushing (146.9/g) vs CHI 30th in yards per carry allowed (4.8), minus; CHI #1 third-down defense (26.6%) vs BUF 4th (45.2%). Form: CHI 8 straight wins; BUF 8-1 last nine. Weather: 30F, wind 5 mph, dry: no effect. EPA/play, rest: n/a. Williams's accuracy and the run-defense mismatch -0.3 => 39.5% vs 38c. +1.5c, below the bar.",
+      "sources": [
+        "optimal-bet.com/nfl/games/cf4ca527-2df5-45c4-af16-1f3fc8a6d751/bears-at-bills-2026-12-19",
+        "predictionmarketspicks.com/nfl/bears-vs-bills-week-15-2026",
+        "wagertalk.com/news/nfl/bears-vs-bills-predictions-picks-and-odds-december-19-2026/",
+        "weatherqb.com/nfl/game/bears-at-bills-dec-19/",
+        "nfl.com/news/nfl-week-15-injury-report-2026-season"
+      ]
+    },
+    {
+      "id": "nfl-phi",
+      "label": "NFL: Eagles ML vs Seahawks",
+      "market_slug": "nfl-sea-phi-2026-12-19",
+      "outcome": "Eagles",
+      "starts_utc": "2026-12-19T22:00:00Z",
+      "prob": 0.165,
+      "ask_at_research": 0.16,
+      "bid_at_research": 0.15,
+      "liquidity_at_research": 1786255,
+      "why": "Anchor (29 books, 10:57 AM ET today): Pinnacle -561/+446 and BookMaker -572/+444 => PHI 17.8%; Circa -720/+530 => 15.3%; Novig -584/+529 => 15.7%; blend about 16.5%. Spread opened SEA -9.5, now -11.5, 88% of bets on SEA. QB: Hurts on IR, Joe Milton III 6th straight start (133.5 pass yds avg in four of his starts, plus a 331-yard game). Efficiency: PHI last in yards/game (258.5) and yards/play (4.5) vs SEA #1 defense (244.2 yds, 4.1/play, 11.2 ppg allowed last five). Injuries: PHI OUT Goedert and CBs Woolen and Ringo, CBs Jones and McWilliams Q => Smith-Njigba (1,548 yds, 14 TD) gains the matchup; SEA OUT Lawrence, Okada, Pritchett, Charbonnet Q (expected to play). Records PHI 4-9, SEA 8-5. EPA, rest, weather n/a. All known injuries are in the line; no adjustment => 16.5% vs 16c. +0.5c. The same page showed Polymarket at +500 (16.7c), so the ask may already be gone.",
+      "sources": [
+        "optimal-bet.com/nfl/games/14ef93da-1945-47ad-a2df-5837623e27bc/seahawks-at-eagles-2026-12-19",
+        "thespread.com/nfl-articles/seahawks-vs-eagles-odds-preview-public-betting-december-19-2026/",
+        "nfl.com/news/nfl-week-15-injury-report-2026-season"
+      ]
+    },
+    {
+      "id": "nfl-jax",
+      "label": "NFL: Jaguars ML at Texans",
+      "market_slug": "nfl-jax-hou-2026-12-20",
+      "outcome": "Jaguars",
+      "starts_utc": "2026-12-20T18:00:00Z",
+      "prob": 0.36,
+      "ask_at_research": 0.35,
+      "bid_at_research": 0.34,
+      "liquidity_at_research": 203177,
+      "why": "Anchor (8:41 AM ET, page fetched this morning): Pinnacle and Circa +170/-195, BookMaker +176/-203 => JAX 35.1-35.9% no-vig. Injury chain: QB Trevor Lawrence OUT (concussion; 3,167 yds, 23 TD, 11 INT), Quinn Ewers starts. JAX went from a 1.5 to 3-point favorite to +3.5, total 47.5 to 40.5: fully priced. Other injuries: JAX OUT LB McLeod, S Merriweather Q; HOU OUT G Ingram and TE Klein, both OTs Brown and Ersery Q, DT Barmore Q, small + for JAX pass rush. Records JAX 9-4, HOU 5-8; HOU won the first meeting, 1-5 ATS at home. EPA, rest, weather, Ewers's own stats n/a. HOU line injuries +0.3 => 36% vs 35c. +1c, no edge.",
+      "sources": [
+        "optimal-bet.com/nfl/games/0dc569de-48ce-4781-a885-88c59102c641/jaguars-at-texans-2026-12-20",
+        "si.com/betting/trevor-lawrence-injury-update-causes-massive-change-to-jaguars-vs-texans-odds-in-nfl-week-15-2026",
+        "news.sportsinteraction.com/nfl/story/jaguars-vs-texans-odds-prediction-122026-216132",
+        "nfl.com/news/nfl-week-15-injury-report-2026-season"
+      ]
+    },
+    {
+      "id": "cfb-ttu",
+      "label": "CFP R1: Texas Tech ML at Miami",
+      "market_slug": "cfb-txtech-mia-2026-12-19",
+      "outcome": "Texas Tech",
+      "starts_utc": "2026-12-20T00:30:00Z",
+      "prob": 0.285,
+      "ask_at_research": 0.27,
+      "bid_at_research": 0.26,
+      "liquidity_at_research": 266572,
+      "why": "Anchor (one line only, weak): TTU +250 / MIA -300 (thespread, Dec 18 late) => 27.6% no-vig. Spread opened MIA -6, touched 9.5, now -8; 59% of bets on TTU. SP+ projects MIA 32.8-26.7 (6.1 points, shorter than the line), +. QBs: Castellanos 253.3 pass and 72.5 rush yds/g over six starts; Mensah 3,970 yds, 36 TD, 4 INT. TTU RB Williams 1,243 yds, 9 TD. Matchup: TTU allows 287.3 pass yds/g vs Mensah and Toney (1,179 yds in nine games), minus. MIA 41.9 ppg for, 20.2 against. Injuries: MIA OUT WR Moore, RB Brown, DB Frederique; TTU OUT WRs Jones and Lee, LB Ash, OL Zambrano, WR Simmons Q (expected to play). EPA, weather n/a. SP+ gap +0.9 => 28.5% vs 27c. +1.5c, below the bar.",
+      "sources": [
+        "thespread.com/ncaaf-articles/texas-tech-vs-miami-odds-preview-public-betting-december-19-2026/"
+      ]
+    },
+    {
+      "id": "cfb-boise",
+      "label": "CFP R1: Boise State ML at Texas",
+      "market_slug": "cfb-boise-tx-2026-12-19",
+      "outcome": "Boise State",
+      "starts_utc": "2026-12-19T20:30:00Z",
+      "prob": 0.14,
+      "ask_at_research": 0.13,
+      "bid_at_research": 0.12,
+      "liquidity_at_research": 294049,
+      "why": "Anchor (one line only, weak): BSU +575 / TEX -875 (thespread, Dec 18 late) => 14.2% no-vig. Opened TEX -21/-1500, now -17.5: moved to Boise. Injuries: TEX OUT six incl. LT Goosby (torn patellar tendon), RB Smothers, TE Townsend, DL Kanu; Manning wore a sling after the SEC title game but practiced and is not on the report. BSU missing DL Edward, G Rasmussen, S Alanis. Manning 23 TD, 12 INT, sacked 36 times, and now without his LT, + for Boise. BSU: Madsen 21 TD/5 INT, Riley 1,511 rush yds, WR Jones 1,150 yds, only 10 sacks allowed in 13 games, 38.0 ppg but 25.8 allowed. TEX defense 17.0 ppg, 298.5 yds/g, Simmons 10.5 sacks. Weather, EPA n/a. Longshot vig bias offsets the OL injury => 14% vs 13c. +1c, no edge.",
+      "sources": [
+        "thespread.com/ncaaf-articles/boise-state-vs-texas-odds-preview-public-betting-december-19-2026/"
+      ]
+    },
+    {
+      "id": "nba-dal",
+      "label": "NBA: Mavericks ML vs Bulls",
+      "market_slug": "nba-chi-dal-2026-12-19",
+      "outcome": "Mavericks",
+      "starts_utc": "2026-12-20T01:00:00Z",
+      "prob": 0.69,
+      "ask_at_research": 0.68,
+      "bid_at_research": 0.67,
+      "liquidity_at_research": 121128,
+      "why": "Anchor (FanDuel only, weak; page fetched 05:16 UTC): DAL -260/+215 => 69.5% no-vig, spread -6.5, total 227.5. numberFire model 73.8% DAL. Injuries: Covers (Dec 18 6:43 PM ET) says DAL could miss two starters including Kyrie Irving: unresolved, -0.5. Form: CHI 7-3 last 10 with strong half-court efficiency. Ratings, pace, rest, official injury report n/a (three preview pages would not load). => 69% vs 68c. +1c, no edge; re-check Irving 30 minutes before tip.",
+      "sources": [
+        "fanduel.com/research/nba-predictions-odds-12-19-2026",
+        "covers.com/nba/moneyline-predictions-picks-dec-19-2026"
+      ]
+    },
+    {
+      "id": "nba-atl",
+      "label": "NBA: Hawks ML vs Magic",
+      "market_slug": "nba-orl-atl-2026-12-19",
+      "outcome": "Hawks",
+      "starts_utc": "2026-12-20T00:00:00Z",
+      "prob": 0.61,
+      "ask_at_research": 0.62,
+      "bid_at_research": 0.61,
+      "liquidity_at_research": 144075,
+      "why": "Anchor (FanDuel only, weak; page fetched 05:16 UTC): ATL -172/+144 => 60.7% no-vig, spread -4.5, total 218.5. numberFire model 72.4% ATL. ORL missing its top two scorers, Banchero and Wagner (known and priced); ATL has won and covered five straight meetings, forces turnovers and crashes the offensive glass. ATL availability today n/a (Jalen Johnson and McCollum were out Dec 17). ATL plays again Dec 20 vs OKC. Ratings, pace, last 10 n/a. +0.3 => 61% vs 62c. -1c, no edge.",
+      "sources": [
+        "fanduel.com/research/nba-predictions-odds-12-19-2026",
+        "covers.com/nba/moneyline-predictions-picks-dec-19-2026"
+      ]
+    }
+  ],
+  "lifts": {},
+  "notes": "No VALUE legs. Strongest lean: Bears ML +1.5c (39.5% vs 38c), tied with Texas Tech ML +1.5c (28.5% vs 27c) but with the sharper anchor (Pinnacle, though a day old). No same-game pairs, so no lifts. Nothing logged to picks.csv. Paper only, never revenue. 41 web lookups."
+}
