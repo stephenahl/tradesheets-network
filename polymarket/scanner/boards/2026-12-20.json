@@ -1,0 +1,161 @@
+{
+  "researched_at": "2026-12-20T16:02:00Z",
+  "method": "Gamma API refused this run (the fetch permission went unanswered). Asks are page prices from cached copies of polymarket.com/sports/nfl (10:03 UTC Dec 20) and /sports/nba/games (03:11 UTC), so they are hours old; bids are inferred as 1 minus the other side's ask, and liquidity was not shown (null). Slugs for the night games are inferred from the UTC-date pattern. Anchors are no-vig book lines, mostly Dec 19 for the NFL and FanDuel alone for the NBA; no Pinnacle page was found. Quick checks, not given legs: BAL 43.8% vs 44c, CLE 43.0 vs 42, CAR 37.8 vs 38, ATL Falcons 31.3 vs 31, NO 27.9 vs 28, JAX 34.8 vs 36, ARI 32.5 vs 34, MIA 13.5 vs 12; IND 51.8% on Dec 19 lines vs 50c, but the market has since moved to TEN, so that gap looks stale. NBA: BKN, HOU, MEM, CLE, MIA, SAS, IND all within about 2c. Tennis, college basketball and bowls not searched.",
+  "legs": [
+    {
+      "id": "nba-atl",
+      "label": "NBA: Hawks ML vs Thunder",
+      "market_slug": "nba-okc-atl-2026-12-20",
+      "outcome": "Hawks",
+      "starts_utc": "2026-12-21T00:00:00Z",
+      "prob": 0.48,
+      "ask_at_research": 0.46,
+      "bid_at_research": 0.45,
+      "liquidity_at_research": null,
+      "why": "Anchor (weak, two quotes): FanDuel -108/-108 => ATL 50.0% no-vig (published 02:25 UTC); a later unnamed-book quote OKC -120/ATL +101 => 47.7% (page cached 09:57 UTC). Later quote weighted more: 48.5%. Form: ATL 17-10, 3 of last 4, 7-5 home; OKC 14-13, 6-9 road. Points: ATL 114.4 for/112.3 against, OKC 113.1/110.8. Players: Gilgeous-Alexander 31.3 pts; Alexander-Walker 20.7. H2H: ATL won at OKC this season. Injuries: Covers says Mitchell (OKC) is out for the season; Pick Dawgz lists J. Williams, Holmgren, Wallace, Caruso (OKC) and Jalen Johnson, McCollum (ATL) without reliable status, so tonight's availability is n/a. ATL is on a back-to-back after ORL Dec 19, -0.5. numberFire 55.4% OKC agrees with a short ATL dog. Pace, ratings n/a. => 48% vs 46c. +2c, below the bar; the ask is about 13 hours old.",
+      "sources": [
+        "fanduel.com/research/nba-predictions-odds-12-20-2026",
+        "covers.com/nba/moneyline-predictions-picks-dec-20-2026",
+        "pickdawgz.com/nba-picks/thunder-vs-hawks-prediction-12-20-2026-nba-picks-today/",
+        "polymarket.com/sports/nba/games (cached 03:11 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nfl-ne-under",
+      "label": "NFL: Patriots-Chiefs Under 36.5",
+      "market_slug": "nfl-ne-kc-2026-12-22-total-36pt5",
+      "outcome": "Under",
+      "starts_utc": "2026-12-22T01:15:00Z",
+      "prob": 0.485,
+      "ask_at_research": 0.47,
+      "bid_at_research": 0.46,
+      "liquidity_at_research": null,
+      "why": "Anchor: books are at 37.5 (VegasInsider consensus -105/-114, Dec 19; Covers -110/-110, 7:30 AM ET Dec 20) => Under 37.5 about 50.5%. Subtract my estimate of about 3 points for a total landing exactly on 37 => 47.5% for Under 36.5. Weather: one forecast has 20 mph winds with gusts to 33, another 13-15 mph with gusts to 22; +1 only, because the total already fell from 45.5 at open (ESPN; Covers has 40.5). QBs: NE Maye OUT, DeVito (rib) did not throw Thursday, rookie Morton next; KC Mahomes full practice Thursday. KC defense 3rd in EPA/play allowed (SI); NE had 193 yards and 9 points vs MIN. Rest n/a. => 48.5% vs 47c. +1.5c, no edge. Market slug inferred, not checked.",
+      "sources": [
+        "covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026",
+        "si.com/betting/patriots-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+        "vegasinsider.com/nfl/nfl-week-15-odds-2026/",
+        "espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+        "polymarket.com/sports/nfl (cached 10:03 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nba-bos",
+      "label": "NBA: Celtics ML vs Pistons",
+      "market_slug": "nba-det-bos-2026-12-20",
+      "outcome": "Celtics",
+      "starts_utc": "2026-12-21T01:00:00Z",
+      "prob": 0.705,
+      "ask_at_research": 0.69,
+      "bid_at_research": 0.68,
+      "liquidity_at_research": null,
+      "why": "Anchor (FanDuel only, weak, 02:25 UTC): BOS -290/DET +235 => 71.4% no-vig, spread -7.5, total 213.5. Against: numberFire only 62.8% BOS, and Covers notes DET 3-1 straight up as a road dog (+8.3 average margin; small sample) and Boston's reliance on threes: -0.9. Injuries, rest, ratings, pace, last 10: n/a (not on the pages read). => 70.5% vs 69c. +1.5c, no edge; a one-book anchor is not enough to act on.",
+      "sources": [
+        "fanduel.com/research/nba-predictions-odds-12-20-2026",
+        "covers.com/nba/moneyline-predictions-picks-dec-20-2026",
+        "polymarket.com/sports/nba/games (cached 03:11 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nba-mil",
+      "label": "NBA: Bucks ML vs Warriors",
+      "market_slug": "nba-gsw-mil-2026-12-20",
+      "outcome": "Bucks",
+      "starts_utc": "2026-12-21T01:00:00Z",
+      "prob": 0.345,
+      "ask_at_research": 0.33,
+      "bid_at_research": 0.32,
+      "liquidity_at_research": null,
+      "why": "Anchor (FanDuel only, weak, 02:25 UTC): GSW -205/MIL +172 => MIL 35.4% no-vig, spread GSW -5.5, total 232.5. numberFire 68.3% GSW. Form: MIL 5-24. Player: Curry healthy, +23.4 on/off net rating, GSW 10-5 when he plays. Those lean GSW: -0.9. Movement: Covers showed GSW 73% on Polymarket Dec 19, 68c overnight, so the price had moved to MIL. MIL injuries, rest, ratings n/a. => 34.5% vs 33c. +1.5c, no edge.",
+      "sources": [
+        "fanduel.com/research/nba-predictions-odds-12-20-2026",
+        "covers.com/nba/moneyline-predictions-picks-dec-20-2026",
+        "polymarket.com/sports/nba/games (cached 03:11 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nfl-lv",
+      "label": "NFL: Raiders ML vs Broncos",
+      "market_slug": "nfl-den-lv-2026-12-20",
+      "outcome": "Raiders",
+      "starts_utc": "2026-12-20T21:25:00Z",
+      "prob": 0.28,
+      "ask_at_research": 0.27,
+      "bid_at_research": 0.26,
+      "liquidity_at_research": null,
+      "why": "Anchor: consensus DEN -298/LV +243 (VegasInsider, Dec 19 4:13 PM ET) => LV 28.0% no-vig; DraftKings -304/+247 (Dec 18) => 27.7%. Line opened DEN -4/-4.5, now -6.5/-7. QB: Fernando Mendoza has been sacked 22 times in four starts; LV allowed seven sacks and lost 41-18 last week, 28th in offensive EPA/play over five weeks, 29.3 points allowed (30th). DEN 10-3 but 7-0 in one-score games (luck) and 30th in net yards (292.6), small + for LV. Injuries: DEN OUT edge Cooper (helps LV protection); LV OUT Powers-Johnson, Q Bech, Zuhn, Pegues, Luter. First meeting DEN 38-24. Weather, rest n/a. Offsetting => 28% vs 27c (26.5c on Polymarket US). +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-15-odds-2026/",
+        "espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+        "defirate.com/odds/nfl/denver-vs-las-vegas-12-20-2026/",
+        "predictionmarketspicks.com/nfl/broncos-vs-raiders-week-15-2026",
+        "covers.com/nfl/week-15-top-picks-sunday-dec-20-2026",
+        "polymarket.com/sports/nfl (cached 10:03 UTC Dec 20)",
+        "polymarket.us/sports/nfl/hub (cached 13:42 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nfl-ne",
+      "label": "NFL: Patriots ML at Chiefs",
+      "market_slug": "nfl-ne-kc-2026-12-22",
+      "outcome": "Patriots",
+      "starts_utc": "2026-12-22T01:15:00Z",
+      "prob": 0.17,
+      "ask_at_research": 0.16,
+      "bid_at_research": 0.15,
+      "liquidity_at_research": null,
+      "why": "Anchor: +441/-592 (VegasInsider, Dec 19) => NE 17.8% no-vig; +450/-600 (Covers, 7:30 AM ET today) => 17.5%. Spread KC -9.5 to -10.5. QB chain: Maye OUT, DeVito (rib) did not throw Thursday, seventh-round rookie Behren Morton would be next; not settled, -0.5. RB Henderson IR, OT Lomu doubtful, CB Jones Q. KC: Mahomes full practice Thursday; WRs Thornton and Royals and CB Sneed on IR. KC defense 3rd in EPA/play allowed; NE run defense 3rd in EPA/rush allowed. Form: NE 7-6, KC 9-4 but 1-2 last three. Wind 13-20 mph lowers scoring. Rest n/a. => 17% vs 16c. +1c, no edge.",
+      "sources": [
+        "covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026",
+        "si.com/betting/patriots-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+        "vegasinsider.com/nfl/nfl-week-15-odds-2026/",
+        "polymarket.com/sports/nfl (cached 10:03 UTC Dec 20)",
+        "polymarket.us/sports/nfl/hub (cached 13:42 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nfl-dal",
+      "label": "NFL: Cowboys ML at Rams",
+      "market_slug": "nfl-dal-la-2026-12-20",
+      "outcome": "Cowboys",
+      "starts_utc": "2026-12-20T21:25:00Z",
+      "prob": 0.355,
+      "ask_at_research": 0.35,
+      "bid_at_research": 0.34,
+      "liquidity_at_research": null,
+      "why": "Anchor: +176/-211 (VegasInsider, Dec 19, and DraftKings via ESPN, Dec 18) => DAL 34.8% no-vig. Injury chain: Rams WRs Nacua and Adams on IR, RT McClendon out, TEs Ferguson and Davis Allen out, Stafford playing with a UCL sprain in his throwing elbow; DAL's Lamb and Javonte Williams (ankles) expected to play, Ferguson Q. Matchup against DAL: last in EPA allowed per handoff and 5.1 yards per carry allowed vs a 4.8 YPC Rams run game (2nd). DAL 29.6 ppg (3rd); LAR allow 18.8 (6th). Rest: DAL off a bye (13 days vs 7), + . Form: DAL 5-8, lost 36-10 last time out; LAR 7-6, lost two straight. Weather n/a. All known for days, so +0.7 only => 35.5% vs 35c. +0.5c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-15-odds-2026/",
+        "espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+        "predictionmarketspicks.com/nfl/cowboys-vs-rams-week-15-2026",
+        "covers.com/nfl/week-15-top-picks-sunday-dec-20-2026",
+        "polymarket.com/sports/nfl (cached 10:03 UTC Dec 20)",
+        "polymarket.us/sports/nfl/hub (cached 13:42 UTC Dec 20)"
+      ]
+    },
+    {
+      "id": "nfl-det",
+      "label": "NFL: Lions ML at Vikings",
+      "market_slug": "nfl-det-min-2026-12-21",
+      "outcome": "Lions",
+      "starts_utc": "2026-12-21T01:20:00Z",
+      "prob": 0.355,
+      "ask_at_research": 0.35,
+      "bid_at_research": 0.34,
+      "liquidity_at_research": null,
+      "why": "Anchor: +166/-198 (VegasInsider, Dec 19) => 36.1% no-vig; DraftKings +171/-205 => 35.4%; Covers +180/-220 => 34.2%; blend 35.3%. ESPN FPI has it a toss-up (MIN 50%). Injury chain: DET LT Sewell on IR, RT Miller out, center may be third string vs MIN, first in sacks (47), pressures and pass-rush win rate. Gibbs (ankle) reported good to go. MIN: Cousins starts (4-1, 5 TD/6 INT), Hockenson Q. Efficiency: DET 1st in net yards (399.3); MIN offense 27th in scoring (19.5), defense 1st (15.5 allowed). Form both 10-3; DET won 19-15 on Nov 1. Rest: MIN about ten days. Stadium has a roof, weather n/a. Injuries are priced (DET was favored in September) => 35.5% vs 35c. +0.5c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-15-odds-2026/",
+        "espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+        "covers.com/nfl/lions-vs-vikings-prediction-picks-odds-dec-20-2026",
+        "predictionmarketspicks.com/nfl/lions-vs-vikings-week-15-2026",
+        "wagertalk.com/news/nfl/lions-vs-vikings-predictions-picks-and-odds-december-20-2026/",
+        "polymarket.com/sports/nfl (cached 10:03 UTC Dec 20)"
+      ]
+    }
+  ],
+  "lifts": {
+    "nfl-ne|nfl-ne-under": 1.0
+  },
+  "notes": "No VALUE legs. Strongest lean: Hawks ML +2c (48% vs 46c), on a weak anchor and an old price. The NE ML / Under 36.5 pair is set to 1.0 (unsure). Nothing logged to picks.csv. Paper only, never revenue. About 42 web lookups."
+}
