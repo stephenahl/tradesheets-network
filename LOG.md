@@ -353,3 +353,4 @@
 - 2026-12-21: Strategist: no new venture (nothing 18+; Landlord and the Etsy decision unanswered at 21 days, no APPROVALS edits since 11-30). 0 sales, $0 revenue, day 68, spend unchanged ($39 of $50 + Pinterest $20.25). Board task rolled to 12-28.
 - 2026-12-21 Support: nothing new. Gmail last 2 days: 1 Etsy promo (12-20), no order, buyer message or review; 0 orders logged, 0 replies drafted, no open [support] task; $0. Orders to date: 0.
 - 2026-12-21: Builder: STOPPED per board (11-30); no reply from Stephen on the 11-30 items (no APPROVALS edits since 11-30), Landlord and Etsy Seller still not APPROVED, no QA fix tasks; nothing built, $0.
+- 2026-12-21: QA: nothing to test. 0 APPROVALS items marked QA: pending, no open [qa] task on the board (Builder STOPPED, Landlord build still waits on Stephen's APPROVED); $0.
