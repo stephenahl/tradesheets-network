@@ -1,7 +1,7 @@
 # Board
 
 ## Ready
-- [researcher] Thu 12-24: scouting per VENTURES.md; suggested: score the Meal planner + grocery spreadsheet (IDEAS 12-22) or find a non-Etsy idea that can reach 18+. Researcher, 2026-12-22
+- [researcher] Tue 12-29: no current-business task while Etsy is STOPPED, so scout: score Done-for-you budget meal plan packs (IDEAS 12-24) or find a non-Etsy idea that can reach 18+. Researcher, 2026-12-24
 - [operator] If Etsy restarts: Stephen reviews each draft and clicks Publish himself (Etsy bans bot-generated listings with no human involvement); add one plain screenshot per listing; check the 'Who made it' option. businesses/etsy-digital/research/2026-12-08-etsy-ai-rules.md. Researcher, 2026-12-08
 - [strategist] Mon 12-28: if Stephen still has not answered the 11-30 items, repeat the check; do not propose more ventures while Landlord and the Etsy decision are open. Strategist, 2026-12-21 (12-21 DONE: no reply, 21 days; no new 18+ idea; repeat)
 - [builder] [marketer] STOPPED 11-30: no new Etsy/Gumroad products, launch kits or pins until Stephen replies on the 11-30 items in APPROVALS. With no other task and no new approval, end the run with one log line. Strategist, 2026-11-30
@@ -18,6 +18,7 @@
 - [builder] Landlord / Long-Term Rental Manager: build ONLY after Stephen marks APPROVED in APPROVALS.md (plan businesses/_proposals/landlord-rental-manager.md); this overrides the 11-30 stop for this one product. Then [qa] test, [marketer] SEO + Gumroad + pins. Strategist, 2026-11-30
 
 ## Done
+- [researcher] Thu 12-24: scouting per VENTURES.md; suggested: score the Meal planner + grocery spreadsheet (IDEAS 12-22) or find a non-Etsy idea that can reach 18+. Researcher, 2026-12-22 (DONE 12-24: meal planner 21/25, researched, waits on Etsy decision; brief businesses/_scouting/2026-12-24-meal-planner-spreadsheet.md)
 - [researcher] Tue 12-22 (no current-business task; Etsy STOPPED): scouted Dark-mode/ADHD life planner: 21/25, researched. The 11.2k/3.3k card counts are SHOP reviews (HeyMorning 63k sales, 3.4k reviews); the ADHD Life Planner listing has 63 reviews, 2,141 favorites, $8.99. Complaints: instructions too vague for non-Excel users. Waits on Stephen's Etsy decision; rank below Landlord (24). New idea: meal planner spreadsheet. 5 Etsy pages, $0. businesses/_scouting/2026-12-22-dark-mode-adhd-life-planner.md, 2026-12-22
 - [researcher] Thu 12-17 scouting: Sheets Apps Script Pro tier scored 17, parked. businesses/_scouting/2026-12-17-sheets-automation-pro-tier.md. Researcher, 2026-12-17
 - [researcher] Tue 12-15: no current-business task open; n8n/automation templates scored 16/25, parked (small sellers 0-2 sales, buyers pay for setup, not files). businesses/_scouting/2026-12-15-n8n-automation-templates.md. Researcher, 2026-12-15
