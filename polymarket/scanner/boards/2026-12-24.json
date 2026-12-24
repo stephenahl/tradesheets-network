@@ -1,0 +1,139 @@
+{
+  "researched_at": "2026-12-24T15:10:00Z",
+  "method": "Gamma API and polymarket.com were refused again this run (fetch permission not answered). Prices come from defirate.com (Polymarket/Kalshi/Polymarket US, Dec 24 07:26 ET), lines.com prediction-market pages (Polymarket, Dec 21-22) and moby.win (aggregated prediction-market price, Dec 24 11:08 ET), so bids are inferred as ask minus 1c and liquidity is unknown (null). Slugs follow the UTC-date pattern (nfl-hou-phi-2026-12-25 confirmed by lines.com; the rest inferred). Anchors: DraftKings (FOX, Dec 23 11:23 ET) and Hard Rock (VegasInsider, Dec 23) for the NFL; US books (rg.org, Dec 22), legz best prices (Dec 24) and youwager (Dec 24 13:51 UTC) for the NBA. Window stretched to the full Christmas slate (TNF tonight, Christmas NFL/NBA up to ~40h out). Skipped: Rams-Seahawks and Nuggets-Warriors (late Dec 25, no fresh line found), 76ers-Lakers (LeBron back/sciatica and Doncic quad contusion both open; Polymarket quotes conflict, 59c vs 72c LAL), tennis (off-season), college bowls (not searched).",
+  "legs": [
+    {
+      "id": "nfl-phi",
+      "label": "NFL TNF: Eagles ML vs Texans",
+      "market_slug": "nfl-hou-phi-2026-12-25",
+      "outcome": "Eagles",
+      "starts_utc": "2026-12-25T01:15:00Z",
+      "prob": 0.255,
+      "ask_at_research": 0.25,
+      "bid_at_research": 0.24,
+      "liquidity_at_research": null,
+      "why": "Anchor: DraftKings HOU -371/PHI +296 (Dec 23) => PHI 24.2% no-vig; Hard Rock -375/+275 => 25.3%; VegasInsider consensus -325/+262 => 26.5%; blend 25.3%. Line: opened HOU -8/-8.5, now -7; total 39.5 -> 36; early spread money on PHI (already in the price). QB chain: Hurts IR (blood clots), Milton doubtful/likely out for season (ankle) => third-stringer Tanner McKee, PHI 0-3 ATS in his starts; Barkley, Goedert, Nolan Smith, Woolen questionable; Baun, Hunt, Greenard IR. HOU: Stroud, 13th EPA/play, 30th EPA/rush, under 20 points three straight, 3-9 ATS as favorite (weak), Montgomery IR; Will Anderson 11.5 sacks vs a depleted PHI line-up. Records HOU 5-9, PHI 4-10. Weather n/a. Nothing unpriced => 25.5% vs 25c. +0.5c, no edge.",
+      "sources": [
+        "foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games",
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026",
+        "defirate.com/odds/nfl/houston-vs-philadelphia-12-24-2026/",
+        "lines.com/prediction-markets/sports/nfl/nfl-hou-phi-2026-12-25"
+      ]
+    },
+    {
+      "id": "nfl-phi-under",
+      "label": "NFL TNF: Texans-Eagles Under 34.5",
+      "market_slug": "nfl-hou-phi-2026-12-25-total-34pt5",
+      "outcome": "Under",
+      "starts_utc": "2026-12-25T01:15:00Z",
+      "prob": 0.475,
+      "ask_at_research": 0.47,
+      "bid_at_research": 0.46,
+      "liquidity_at_research": null,
+      "why": "Anchor: Hard Rock 36 (Over -105/Under -115) => Over 36 48.9% no-vig; DraftKings 36.5. Under 34.5 = Under 36 minus my estimate of ~5% for totals landing on 35 or 36 => ~47.5%. Stats: HOU under 20 points three straight; PHI on a third-string QB; both defenses better than offenses; Over 7-7 for both. Total already fell 39.5 -> 36, so the low-scoring case is priced. Weather n/a (not found). => 47.5% vs 47c. +0.5c, no edge. Slug inferred, not checked.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026",
+        "lines.com/prediction-markets/sports/nfl/nfl-hou-phi-2026-12-25",
+        "defirate.com/odds/nfl/houston-vs-philadelphia-12-24-2026/"
+      ]
+    },
+    {
+      "id": "nfl-gb",
+      "label": "NFL Xmas: Packers ML at Bears",
+      "market_slug": "nfl-gb-chi-2026-12-25",
+      "outcome": "Packers",
+      "starts_utc": "2026-12-25T18:00:00Z",
+      "prob": 0.39,
+      "ask_at_research": 0.38,
+      "bid_at_research": 0.37,
+      "liquidity_at_research": null,
+      "why": "Anchor: DraftKings CHI -175/GB +147 (Dec 23) => GB 38.9%; Hard Rock -180/+150 => 38.4%; blend 38.7%. Line moved CHI -4.5 -> -3.5 on sharp GB money (priced). Injury chain: CHI CB Kyler Gordon (hamstring) DNP, not expected to play; S Thieneman (concussion) and LB Hicks DNP; LB Bush out for season => Love (98.2 rating, 3,662 yds) faces CB2/CB3. GB: TE Kraft out for season, Watson (quad) and Jacobs (finger, illness) limited. Stats: CHI 27.5 ppg/20.3 allowed, 136.5 rush yds/g; GB 23.8/23.6. Form: CHI 11-3, 6-1 at home, lost 34-28 at BUF (8-game streak ended); GB beat MIA 28-7, won 31-7 at Chicago in October. Weather n/a. +0.3 for the CHI secondary => 39% vs 38c. +1c, no edge.",
+      "sources": [
+        "foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games",
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "defirate.com/odds/nfl/green-bay-vs-chicago-12-25-2026/"
+      ]
+    },
+    {
+      "id": "nfl-den",
+      "label": "NFL Xmas: Broncos ML vs Bills",
+      "market_slug": "nfl-buf-den-2026-12-25",
+      "outcome": "Broncos",
+      "starts_utc": "2026-12-25T21:30:00Z",
+      "prob": 0.385,
+      "ask_at_research": 0.38,
+      "bid_at_research": 0.37,
+      "liquidity_at_research": null,
+      "why": "Anchor: DraftKings BUF -175/DEN +147 (Dec 23) => DEN 38.9%; Hard Rock -175/+145 => 38.7%; DraftKings Dec 21 -191/+160 => 37.1% (line has drifted to DEN). Stats: BUF 4th in EPA/play, 30.0 ppg, 146.9 rush yds/g; DEN defense 12th EPA, 20.7 allowed, 37 sacks. Records BUF 12-2, DEN 11-3; DEN 6-0 ATS at home, won 18 straight one-score games (mostly luck, discounted). Injuries: DEN edge Jonathon Cooper and LB Singleton DNP (ankle), RT McGlinchey limited; BUF Rousseau limited, Landon Jackson (concussion) DNP. Altitude/home in the price. Weather n/a. => 38.5% vs 38c. +0.5c, no edge.",
+      "sources": [
+        "foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games",
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+        "defirate.com/odds/nfl/buffalo-vs-denver-12-25-2026/"
+      ]
+    },
+    {
+      "id": "nba-sas",
+      "label": "NBA Xmas: Spurs ML at Knicks",
+      "market_slug": "nba-sas-nyk-2026-12-25",
+      "outcome": "Spurs",
+      "starts_utc": "2026-12-25T17:00:00Z",
+      "prob": 0.625,
+      "ask_at_research": 0.62,
+      "bid_at_research": 0.61,
+      "liquidity_at_research": null,
+      "why": "Anchor: legz best prices SAS 1.58/NYK 2.55 (Dec 24) => SAS 61.7% no-vig; US books Dec 22 were -133 to -141 (~55%) before Wembanyama was cleared (played Dec 23 vs BKN after an ankle scare/rest night). Stats: SAS 25-6, 13-2 road, 8-2 last 10, 3rd ORtg, 1st DRtg; NYK 15-14, 3-7 last 10, 15th ORtg. Injuries: NYK Brunson (wrist, cortisone shot, missed Monday) questionable, McBride/Shamet/Clarkson out; SAS Fox (hamstring), K. Johnson out. Rest: SAS on one day's rest after Wednesday. Dimers model SAS 63.9%. => 62.5% vs 62c (moby/lines Polymarket quote; Dec 22 quote was 60.5c). +0.5c, no edge; Brunson's status could move this either way.",
+      "sources": [
+        "rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
+        "legz.com.au/nba/matches/5717/san-antonio-spurs-v-new-york-knicks",
+        "rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070",
+        "particle.news/story/spurs-return-wembanyama-for-nets-tune-up-before-christmas-day-rematch",
+        "dimers.com/nba/news/five-stats-you-need-to-know-for-nba-on-christmas-day-2026",
+        "lines.com/prediction-markets/sports/nba/nba-sas-nyk-2026-12-25"
+      ]
+    },
+    {
+      "id": "nba-mia",
+      "label": "NBA Xmas: Heat ML at Celtics",
+      "market_slug": "nba-mia-bos-2026-12-25",
+      "outcome": "Heat",
+      "starts_utc": "2026-12-25T19:30:00Z",
+      "prob": 0.335,
+      "ask_at_research": 0.34,
+      "bid_at_research": 0.33,
+      "liquidity_at_research": null,
+      "why": "Anchor (weak, offshore, Dec 22): 1xBet BOS 1.47/MIA 2.81 => MIA 34.3% no-vig, spread BOS -6.5, total 225.5. Dimers model BOS 69.7%. Stats: BOS 21-8, nine straight wins, 11-2 home, +9.3 differential (2nd), allows fewest paint points (vs Antetokounmpo 27.5/12.9), 25th in pace; MIA 20-9, 8-2 last 10, fastest pace, 118.5 ppg, 7-6 road. Injuries: BOS Queta day-to-day (knee bruise); MIA none listed. Rest n/a. => 33.5% vs 34c. -0.5c, no edge.",
+      "sources": [
+        "rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
+        "rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070",
+        "dimers.com/nba/news/five-stats-you-need-to-know-for-nba-on-christmas-day-2026",
+        "lines.com/prediction-markets/sports/nba/nba-sas-nyk-2026-12-25"
+      ]
+    },
+    {
+      "id": "nba-okc",
+      "label": "NBA Xmas: Thunder ML at Timberwolves",
+      "market_slug": "nba-okc-min-2026-12-25",
+      "outcome": "Thunder",
+      "starts_utc": "2026-12-26T01:00:00Z",
+      "prob": 0.355,
+      "ask_at_research": 0.34,
+      "bid_at_research": 0.33,
+      "liquidity_at_research": null,
+      "why": "Anchor: MIN -200/OKC +170 (youwager, Dec 24 13:51 UTC; spread opened -4.5, now -5.5) => OKC 35.7% no-vig; Dec 23 MIN -154 (~41.8%), so the line moved hard to MIN. Dimers model MIN 66%. Injuries: OKC without Jalen Williams, Holmgren, Wallace, Mitchell, Sorber; Caruso (ankle) and Jaylin Williams (illness) est. back Dec 25. MIN without Edwards (knee, est. Dec 28) and DiVincenzo; Shannon Jr. est. back Dec 25. Stats: ORtg OKC 113.0, MIN 112.9; MIN DRtg 106.4 (3rd); pace OKC 100.2, MIN 102.0; eFG OKC 53.3%, MIN 55.8%. Form: OKC 15-13, struggling offensively; MIN 20-10 but lost three straight. Gilgeous-Alexander 30.9 ppg; Ball 19.4. Rest/H2H n/a. => 35.5% vs 34c (moby aggregate, not a Polymarket book quote; Dec 21 Polymarket was 37.5c). +1.5c, below the bar.",
+      "sources": [
+        "blog.youwager.lv/2026/12/24/thunder-vs-timberwolves-betting-prediction-christmas-odds-matchup-preview/",
+        "rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
+        "dimers.com/nba/news/five-stats-you-need-to-know-for-nba-on-christmas-day-2026",
+        "moby.win/sports/nba/thunder-vs-timberwolves-prediction-2026-12-25/",
+        "lines.com/prediction-markets/sports/nba/nba-okc-min-2026-12-25"
+      ]
+    }
+  ],
+  "lifts": {
+    "nfl-phi|nfl-phi-under": 1.0
+  },
+  "notes": "No VALUE legs. Strongest lean: Thunder ML +1.5c (35.5% vs 34c), on an aggregated price after a big line move to MIN. Every NFL price sits within 1c of the no-vig book line. The PHI ML / Under 34.5 pair is set to 1.0 (unsure). Nothing logged to picks.csv. Paper only, never revenue. About 34 web lookups."
+}
