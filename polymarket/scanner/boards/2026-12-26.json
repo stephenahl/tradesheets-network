@@ -1,0 +1,154 @@
+{
+  "researched_at": "2026-12-26T16:30:00Z",
+  "method": "Polymarket prices from gamma-api public-search (stored copies retrieved 2026-12-26 13:00-13:25 UTC; per-outcome ask/bid from bestBid/bestAsk on outcome 0 and its mirror). Anchors: VegasInsider consensus (updated Dec 25 11:41 PM ET), bet365 via FOX (Dec 25 10:43 AM ET), DraftKings via CBS (Dec 21) and Saturday book moves via TheRx. Window: Sat Dec 26 NFL (CIN-IND, WAS-MIN), Sun Dec 27 1pm and 4pm NFL, one bowl. Skipped: Jaguars-Cowboys and Giants-Lions (beyond ~30h), NBA (budget), tennis (off-season). Polymarket ML matched no-vig books within 1-1.5c in 9 of 10 NFL games; CLE was the widest gap (2.3c vs consensus).",
+  "legs": [
+    {
+      "id": "nfl-cle",
+      "label": "NFL: Browns ML at Ravens",
+      "market_slug": "nfl-cle-bal-2026-12-27",
+      "outcome": "Browns",
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "prob": 0.415,
+      "ask_at_research": 0.39,
+      "bid_at_research": 0.38,
+      "liquidity_at_research": 266388,
+      "why": "Anchor: VegasInsider consensus BAL -157/CLE +133 (Dec 25 late) => CLE 41.3% no-vig; DraftKings Dec 21 BAL -142/+120 => 43.4%; bet365 Dec 25 -164/+139 => 40.2%; blend 41.3%. Line: lookahead BAL -9.5 collapsed to -3 after Lamar Jackson went on IR (thumb), so it is priced. QBs: BAL Jacoby Brissett 0-4-1 as starter (62.9%, 5 TD/4 INT); CLE Shedeur Sanders (2-1 in last 3, but 2 INT in 21-13 loss at NYG). Injuries (final report Dec 25): BAL OLB Mike Green (sack leader) OUT, Hendrickson IR, CB Wiggins doubtful, CB Humphrey, S Hamilton, CB Martin, CB Kone, S K. Jackson all questionable; CLE CB Tyson Campbell and DT Mike Hall OUT, RT Tytus Howard and LB Q. Williams questionable, RB Judkins back. Efficiency: yds/play CLE 5.2 (19th) vs BAL 5.6 (9th); allowed 5.1 both; CLE pressure 31.1% (4th) vs BAL 3rd-down 33.7% (30th); CLE sack rate allowed 10.2% (31st). Situation: CLE 8-6 in the playoff race, BAL 4-9-1 eliminated, 1-5 at home; trends (CLE 9-5 ATS) treated as weak. Weather n/a. Report was out before the consensus quote, so only +0.2 for five Ravens DBs being questionable => 41.5% vs 39c ask. +2.5c, below the 3c bar. Polymarket (38/39) sits below every book: watch for a live ask of 38c or lower.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "predictem.com/nfl/browns-at-ravens-nfl-week-16-preview-odds-and-line-moves/",
+        "baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026",
+        "dawgpounddaily.com/browns-final-injury-report-is-concerning-but-ravens-situation-is-worse-01mar32gcd1y",
+        "espn.com/nfl/preview/_/gameId/401873149",
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "nfl-was",
+      "label": "NFL Sat: Commanders ML at Vikings",
+      "market_slug": "nfl-was-min-2026-12-27",
+      "outcome": "Commanders",
+      "starts_utc": "2026-12-27T01:00:00Z",
+      "prob": 0.26,
+      "ask_at_research": 0.25,
+      "bid_at_research": 0.24,
+      "liquidity_at_research": 435985,
+      "why": "Anchor: VegasInsider consensus MIN -331/WAS +267 => WAS 26.2%; BetOnline -350/+275 => 25.5%; bet365 -330/+265 => 26.3%; blend 26.0%. Line MIN -6.5 -> -7 (priced). QBs: Daniels full practice (elbow, finger); Cousins starts for MIN. Injuries: WAS out Burks, Omenihu, Quan Martin, Luvu Q; Diggs and G Cosmi back limited. MIN out TE Oliver, LB Van Noy, CB Pierre Q, Hockenson full, Aaron Jones limited. Stats: MIN 16.3 pts allowed, 43.8% RZ TD allowed, 10.5% sack rate (league-high pressure) vs WAS 22.0 ppg/23.4 allowed; MIN offense 19.9 ppg, 3.9 ypc. Both on short rest; indoor, weather n/a. Records MIN 10-4, WAS 6-7-1. Nothing unpriced => 26% vs 25c. +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "therx.com/nfl/commanders-vikings-prediction-december-26-2026/58302/",
+        "therx.com/sportswire/therx-insiders-daily-briefing-bengals-colts-vikings-five-bowls/58343/",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "nfl-pit",
+      "label": "NFL: Steelers ML vs Panthers",
+      "market_slug": "nfl-car-pit-2026-12-27",
+      "outcome": "Steelers",
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "prob": 0.42,
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.4,
+      "liquidity_at_research": 237847,
+      "why": "Anchor: VegasInsider consensus CAR -150/PIT +126 => PIT 42.4%; bet365 -157/+132 => 41.4%; DraftKings Dec 21 -131/+111 (pre-news). Line CAR -1 -> -3 after Mason Rudolph (hamstring) was ruled out for the season: rookie 6th-rounder Will Howard makes his first start (priced). PIT defense top-5 in yards and points allowed, but the offense has not scored 2+ TDs since mid-November; tied BAL 13-13 last week. CAR 8-6, NFC South clinched (rest/motivation risk is small with seeding open), Bryce Young 4 TD passes in consecutive weeks, 97 points in last two. PIT 8-5-1 controls its playoff path. Weather n/a. => 42% vs 41c. +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "foxsports.com/articles/nfl/steelers-turn-to-rookie-qb-will-howard-as-the-surging-panthers-visit-pittsburgh",
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "nfl-kc",
+      "label": "NFL: Chiefs ML vs 49ers",
+      "market_slug": "nfl-sf-kc-2026-12-27",
+      "outcome": "Chiefs",
+      "starts_utc": "2026-12-27T21:25:00Z",
+      "prob": 0.42,
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.4,
+      "liquidity_at_research": 301157,
+      "why": "Anchor: VegasInsider consensus SF -157/KC +132 => KC 41.4%; bet365 -180/+150 => 38.4%; DraftKings Dec 21 -156/+132 => 41.5%; blend 41%. Injuries: SF WR Mike Evans and WR Deebo Samuel OUT, CB Lenoir OUT, G Puni OUT, LB Greenlaw Q, QB Mac Jones (ankle) limited; KC Mahomes full (knee), C Creed Humphrey Q, DL Norman-Lott and Anudike-Uzomah OUT, Rice full. Line SF -2.5 -> -3 with the WR news already out. +1 for SF losing two starting WRs plus CB1 on the road => 42% vs 41c. +1c, no edge. EPA/last-5 not found (n/a).",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "teamrankings.com/nfl/matchup/49ers-chiefs-week-16-2026/injuries",
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "nfl-ten",
+      "label": "NFL: Titans ML at Raiders",
+      "market_slug": "nfl-ten-lv-2026-12-27",
+      "outcome": "Titans",
+      "starts_utc": "2026-12-27T21:05:00Z",
+      "prob": 0.415,
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.4,
+      "liquidity_at_research": 243241,
+      "why": "Anchor: VegasInsider consensus LV -156/TEN +132 => TEN 41.4%; bet365 -154/+129 => 41.9%. Line LV -2.5 -> -3, total 50.5 -> 51.5. TEN beat IND 20-14 last week. Injuries, EPA, last-5: not researched in depth this run (n/a; budget). => 41.5% vs 41c. +0.5c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+        "clutchpoints.com/betting/bengals-vs-colts-prediction-odds-pick-for-nfl-week-16-2026",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "nfl-ind",
+      "label": "NFL Sat: Colts ML vs Bengals",
+      "market_slug": "nfl-cin-ind-2026-12-27",
+      "outcome": "Colts",
+      "starts_utc": "2026-12-26T21:30:00Z",
+      "prob": 0.2,
+      "ask_at_research": 0.21,
+      "bid_at_research": 0.2,
+      "liquidity_at_research": 605189,
+      "why": "Anchor: VegasInsider consensus CIN -431/IND +337 => IND 22.0%, but Saturday books moved CIN -7.5 -> -8.5/-9.5 (FanDuel -8.5, Bovada/BookMaker -9, DraftKings/BetOnline -9.5) with no stated cause; at -9 the no-vig IND ML is ~19.5-20%. Polymarket CIN -8.5 trades 51/52c, consistent. QBs: Burrow (ribs) expected to play; Richardson starts for IND, pressured on 41.2% of dropbacks, IND passing 166 yds/g (near last). Injuries: CIN out Dugger, C. Johnson, Bozeman, Chase Brown Q; IND Sauce Gardner, Grover Stewart, CJ Allen IR, Walley out. Stats: CIN passing 276 yds/g (1st), allows 25.1 ppg; IND 20.1 ppg, Taylor 1,016 yds. CIN lost 45-20 at CAR; IND lost 20-14 to TEN. Records 9-5 vs 4-10. Indoor. => 20% vs 21c. -1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "therx.com/sportswire/therx-insiders-daily-briefing-bengals-colts-vikings-five-bowls/58343/",
+        "bleachernation.com/betting/2026/12/26/bengals-vs-colts-oddsw16/",
+        "clutchpoints.com/betting/bengals-vs-colts-prediction-odds-pick-for-nfl-week-16-2026",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "nfl-ari",
+      "label": "NFL: Cardinals ML at Saints",
+      "market_slug": "nfl-ari-no-2026-12-27",
+      "outcome": "Cardinals",
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "prob": 0.295,
+      "ask_at_research": 0.29,
+      "bid_at_research": 0.28,
+      "liquidity_at_research": 234249,
+      "why": "Anchor: VegasInsider consensus NO -273/ARI +224 => ARI 29.7%; bet365 -280/+230 => 29.1%. Line NO -4 -> -6.5: ARI QB Kedon Slovis left the last game (abdominal), RB Jeremiyah Love returning from ankle. QB status for Sunday not confirmed (n/a); the move suggests the market expects a downgrade. => 29.5% vs 29c. +0.5c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+        "cbssports.com/nfl/news/nfl-week-16-odds-betting-lines-for-every-game-2026/",
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    },
+    {
+      "id": "cfb-minn",
+      "label": "CFB Cactus Bowl: Minnesota ML vs UCF",
+      "market_slug": "cfb-minnst-ucf-2026-12-26",
+      "outcome": "Minnesota",
+      "starts_utc": "2026-12-27T00:30:00Z",
+      "prob": 0.385,
+      "ask_at_research": 0.38,
+      "bid_at_research": 0.37,
+      "liquidity_at_research": 105023,
+      "why": "Anchor: UCF -3.5 at several books Saturday (opened UCF -1) => Minnesota ~38.5% no-vig (ML not found; spread converted). Move cause: Minnesota starter Drake Lindsey entered the transfer portal, Max Shikenjanski starts (priced). Polymarket UCF -3.5 trades 50/51c, in line. Bowl opt-outs beyond the QB, team stats, weather (Tempe, indoor-like conditions) n/a this run. => 38.5% vs 38c. +0.5c, no edge.",
+      "sources": [
+        "therx.com/sportswire/therx-insiders-daily-briefing-bengals-colts-vikings-five-bowls/58343/",
+        "gamma-api.polymarket.com/public-search (retrieved 2026-12-26 ~13:00 UTC)"
+      ]
+    }
+  ],
+  "lifts": {},
+  "notes": "No VALUE legs. Strongest lean: Browns ML at Ravens, 41.5% vs 39c ask (+2.5c): Polymarket sits below every book while Baltimore plays Brissett and lists five DBs questionable plus sack leader Mike Green out. All legs are in different games, so no lifts. Nothing logged to picks.csv. Paper only, never revenue. About 37 web lookups."
+}

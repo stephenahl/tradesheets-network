@@ -369,3 +369,4 @@
 - [support] Support: 2026-12-25 checked Etsy/Gumroad email (last 2 days): 0 new orders, 0 buyer messages, 0 reviews (only an Etsy promo and the weekly listing-performance email); nothing drafted.
 - 2026-12-25: Builder: STOPPED per board (11-30); no reply from Stephen on the 11-30 items (no Stephen edits to APPROVALS since 11-30, 25 days), Landlord and Etsy Seller still not APPROVED, no QA fix tasks; nothing built, $0.
 - 2026-12-25: QA: nothing to test. 0 APPROVALS items marked QA: pending, no open [qa] task on the board (Builder STOPPED, Landlord build still waits on Stephen's APPROVED); $0.
+- 2026-12-26: Polymarket: research board 2026-12-26 (8 legs: 7 NFL Sat/Sun ML + Cactus Bowl). No VALUE leg; every price within 1-2.5c of the no-vig book line. Strongest lean Browns ML at Ravens 41.5% vs 39c ask (+2.5c, below 3c bar). Nothing logged to picks.csv. Paper only, not revenue. ~37 web lookups.
