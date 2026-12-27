@@ -1,0 +1,171 @@
+{
+  "researched_at": "2026-12-27T16:30:00Z",
+  "method": "Polymarket gamma-api and lines.com/defirate per-game pages were blocked this run (fetch permission not answered), so Polymarket prices come from defirate's Week 16 hub (blended Kalshi + Polymarket US midpoints, Dec 27 1:34 AM ET), defirate per-game PM US quotes (Dec 26 ~17:30 UTC) and lines.com PM page for NE-NYJ (Dec 27 14:19 UTC); ask = mid + 0.5c, bid = mid - 0.5c. Run combo.mjs live on the Mac to get real asks. Slugs follow nfl-<away>-<home>-2026-12-27 (verified for ne-nyj, sf-kc, car-pit, tb-atl, cle-bal, ari-no, ten-lv; lac-mia and jax-dal assumed by pattern). Liquidity for MIA, ATL, DAL is an estimate. Anchors: VegasInsider consensus (updated Dec 26 7:24 PM), plus FanDuel/BetMGM/BetRivers (lines.com), bet365 (Dimers), BookMaker and BetMGM (therx/covers). Window: Sun Dec 27 1pm/4pm and SNF. Skipped: Giants-Lions MNF (beyond ~30h), NBA and bowls (budget; fetch blocks), tennis (off-season). No VALUE leg: every Polymarket price within 2c of the no-vig line.",
+  "legs": [
+    {
+      "id": "nfl-mia",
+      "label": "NFL: Dolphins ML vs Chargers",
+      "market_slug": "nfl-lac-mia-2026-12-27",
+      "outcome": "Dolphins",
+      "prob": 0.355,
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "ask_at_research": 0.335,
+      "bid_at_research": 0.325,
+      "liquidity_at_research": 250000,
+      "why": "Anchor: VI consensus LAC -211/MIA +176 => MIA 34.8% no-vig; FanDuel -220/+184 => 33.9%; BetMGM -220/+180 => 34.2%; bet365 (Dimers, Dec 27 9:39 AM ET) -235/+190 => 33.0%; blend 34.0%. Line LAC -4 open -> -4.5 (most money on LAC). QBs: Herbert (LAC, 291 yds 2 TD last week) vs Malik Willis (MIA, starts again). Injuries: LAC WR Tre' Harris OUT, LB Daiyan Henley OUT, RB Vidal, TE Njoku, S Mickens Q; MIA G Savaiinaea OUT, WR Reagor OUT, CB Brents Q. Records LAC 2-12, MIA 1-13, both eliminated. Stats: ppg LAC 18.0/MIA 14.9; allowed 26.4/26.5; yds/g 294.6 vs 267.2; MIA allows 46.3% on 3rd down, 64.2% RZ TD; EPA n/a. Situation: West Coast team at 1pm ET (10am body clock) in Miami, though LAC has 3 extra days of rest (played Thursday); showers ~77F forecast (lowers scoring, helps the dog slightly). Trends LAC 2-11-1 ATS (weak evidence). Dimers model MIA 39.5% (model, not sharp). +1.5 for body clock + weather + LAC injuries => 35.5% vs ~33.5c. +2c, below the 3c bar. Price: defirate blended mid 33 (no direct Polymarket quote this run; liquidity estimated, n/a).",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/ (updated Dec 25 7:51 PM ET)",
+        "therx.com/nfl/chargers-dolphins-prediction-december-27-2026/58322/",
+        "lines.com/nfl/game/chargers-vs-dolphins/19686",
+        "dimers.com/nfl/predictions/2026_16_mia_lac"
+      ]
+    },
+    {
+      "id": "nfl-ne",
+      "label": "NFL: Patriots ML at Jets",
+      "market_slug": "nfl-ne-nyj-2026-12-27",
+      "outcome": "Patriots",
+      "prob": 0.445,
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "ask_at_research": 0.44,
+      "bid_at_research": 0.43,
+      "liquidity_at_research": 7600000,
+      "why": "Anchor: VI consensus NE +117/NYJ -139 => NE 44.2% no-vig; BetAnything +130/-150 => 41.6%; blend ~43.5-44%. Line: opened NYJ -3 / -160 and moved to -2.5 / -139 with nearly all money on NE. QB: Drake Maye OUT (fractured fibula); Tommy DeVito (Q, chest/ribs, expected to start; 4th straight start). NE RB Henderson OUT (illness), Stevenson Q, RT Moses limited; NYJ G Parham Q, DE Bailey Q (expected to play); Geno Smith starts. Records NE 8-6 (4-0 division, in AFC East race) vs NYJ 5-9 (1-5 home). Stats: ppg 22.4 vs 21.5, allowed 21.9 vs 23.4; RZ TD 57.9% vs 42.6%, NYJ allows ~2/3 RZ TD; 3rd down 39.8% vs 35%; sack rate allowed NE 8.6%. Last: NE W 23-20 at KC (Monday, short week), NYJ W 35-14 at ARI (extra day of rest). Earlier meeting NE 26-19. Weather ~48F cloudy. +0.5 for motivation gap (NE playing for division) offset by short rest => 44.5% vs 44c. +0.5c, no edge. Polymarket liquidity $7.6M (lines.com).",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/ (updated Dec 25 7:51 PM ET)",
+        "lines.com/prediction-markets/sports/nfl/nfl-ne-nyj-2026-12-27",
+        "therx.com/nfl/patriots-jets-prediction-december-27-2026/58323/"
+      ]
+    },
+    {
+      "id": "nfl-atl",
+      "label": "NFL: Falcons ML vs Buccaneers",
+      "market_slug": "nfl-tb-atl-2026-12-27",
+      "outcome": "Falcons",
+      "prob": 0.385,
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "ask_at_research": 0.385,
+      "bid_at_research": 0.375,
+      "liquidity_at_research": 250000,
+      "why": "Anchor: VI consensus TB -177/ATL +149 => ATL 38.6% no-vig; Heritage -155/+132 (earlier) => 41.9%. Line TB -3 -> -3.5, total 42.5 -> 40.5 after Bijan Robinson was ruled OUT Friday (priced in consensus). ATL also without WR Drake London (concussion, OUT) and QB Penix (IR): Daniel Jones starts over Dalton. TB: RB Bucky Irving OUT, S Winfield OUT, LT Wirfs and DT Vea on IR, LB Anzalone Q; Mayfield starts. Records TB 5-9, ATL 4-10, both eliminated. Stats: ppg 22.6 vs 18.7, allowed 23.1 vs 25.3; TB rush 147.6 yds/g (2nd) but without Irving and Wirfs; TB sack rate allowed 9.7% vs ATL D 5.5%; ATL 1-6 home. Last: TB L 20-32 vs NO (5 turnovers), ATL W 22-21 at WAS. Indoor. Nothing unpriced => 38.5% vs ~38.5c. 0c, no edge. Price: defirate blended mid 38 (no direct quote).",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/ (updated Dec 25 7:51 PM ET)",
+        "therx.com/nfl/buccaneers-falcons-prediction-december-27-2026/58306/"
+      ]
+    },
+    {
+      "id": "nfl-dal",
+      "label": "NFL SNF: Cowboys ML vs Jaguars",
+      "market_slug": "nfl-jax-dal-2026-12-27",
+      "outcome": "Cowboys",
+      "prob": 0.365,
+      "starts_utc": "2026-12-28T01:20:00Z",
+      "ask_at_research": 0.365,
+      "bid_at_research": 0.355,
+      "liquidity_at_research": 300000,
+      "why": "Anchor: VI consensus JAX -182/DAL +153 => DAL 38.0% no-vig; BookMaker -207/+173 => 35.2%; BetMGM (Dec 23) -200/+165 => 36.4%; blend ~36.5%. QB: Trevor Lawrence cleared concussion protocol Dec 24, no designation (priced: Kalshi JAX 48 -> 63-66%). JAX WR/CB Travis Hunter Q (thumb), RT Faalele Q, LT Van Lanen OUT for season (Milum starts); DAL TE Ferguson IR, CBs Durant (concussion) and Revel (finger) TBD, Prescott starts. Records JAX 10-4 (W2), DAL 5-9 (L3, eliminated, 2-5 home). Efficiency: JAX D top-3 in EPA/play, DVOA and success rate; DAL D worst in NFL, allows 152.4 rush yds/g vs JAX 4th-highest run rate; DAL O 29.1 ppg, 3rd-down 46.6% (3rd), RZ TD 77.4%. Last: JAX W 16-10 at HOU with Ewers; DAL L 23-30 at LAR. Indoor (roof). Lawrence back and the run-game matchup favor JAX, but they are in the price. => 36.5% vs Polymarket ~36.5c (PM US DAL ask 34.5c Dec 26, blended 37 Dec 27). 0c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/ (updated Dec 25 7:51 PM ET)",
+        "defirate.com/odds/nfl/jacksonville-vs-dallas-12-27-2026/",
+        "therx.com/nfl/jaguars-cowboys-nfl-week-16-betting-preview-2026/58175/",
+        "covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-early-leans-week-16-2026"
+      ]
+    },
+    {
+      "id": "nfl-cle",
+      "label": "NFL: Browns ML at Ravens",
+      "market_slug": "nfl-cle-bal-2026-12-27",
+      "outcome": "Browns",
+      "prob": 0.42,
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.4,
+      "liquidity_at_research": 266388,
+      "why": "Refresh of 2026-12-26 leg. Anchor now VI consensus CLE +130/BAL -154 => CLE 41.8% (was 41.3%); line opened BAL -1, now -3 after Lamar Jackson to IR (Brissett starts, 0-4-1). Most spread money on CLE. Injuries unchanged from final report: BAL OLB Green OUT, 5 DBs Q incl. Hamilton and Humphrey; CLE CB Campbell and DT Hall OUT. CLE pressure rate 31.1% (4th) vs BAL 3rd-down 33.7% (30th); CLE sack rate allowed 10.2% (31st). +0.2 for the Ravens DB list => 42%. Polymarket has moved up from 39c to ~41c (defirate blended 41), so yesterday's +2.5c lean is gone: +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026",
+        "boards/2026-12-26.json"
+      ]
+    },
+    {
+      "id": "nfl-pit",
+      "label": "NFL: Steelers ML vs Panthers",
+      "market_slug": "nfl-car-pit-2026-12-27",
+      "outcome": "Steelers",
+      "prob": 0.42,
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.4,
+      "liquidity_at_research": 237847,
+      "why": "Refresh. VI consensus CAR -154/PIT +130 => PIT 41.8%. Rookie Will Howard starts (Rudolph OUT, season), priced (line CAR -1 -> -3). PIT D top-5 in yards/points allowed; offense no 2+ TD game since mid-Nov. CAR 8-6, division clinched, Young 4 TD passes in each of last 2. Kalshi CAR 35 -> 60%. => 42% vs ~41c. +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "foxsports.com/articles/nfl/steelers-turn-to-rookie-qb-will-howard-as-the-surging-panthers-visit-pittsburgh"
+      ]
+    },
+    {
+      "id": "nfl-kc",
+      "label": "NFL: Chiefs ML vs 49ers",
+      "market_slug": "nfl-sf-kc-2026-12-27",
+      "outcome": "Chiefs",
+      "prob": 0.42,
+      "starts_utc": "2026-12-27T21:25:00Z",
+      "ask_at_research": 0.41,
+      "bid_at_research": 0.4,
+      "liquidity_at_research": 301157,
+      "why": "Refresh. VI consensus SF -155/KC +131 => KC 41.6%; PM US KC 40.8c, Kalshi 42c (Dec 26). SF WRs Evans and Samuel, CB Lenoir, G Puni OUT; Mac Jones limited (ankle); Mahomes full; KC C Humphrey Q. Line SF -2.5 steady, total 48 -> 46.5. +0.5 for SF's depleted WR room and CB1 => 42% vs 41c. +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "defirate.com/odds/nfl/san-francisco-vs-kansas-city-12-27-2026/",
+        "teamrankings.com/nfl/matchup/49ers-chiefs-week-16-2026/injuries"
+      ]
+    },
+    {
+      "id": "nfl-ten",
+      "label": "NFL: Titans ML at Raiders",
+      "market_slug": "nfl-ten-lv-2026-12-27",
+      "outcome": "Titans",
+      "prob": 0.415,
+      "starts_utc": "2026-12-27T21:05:00Z",
+      "ask_at_research": 0.405,
+      "bid_at_research": 0.395,
+      "liquidity_at_research": 243241,
+      "why": "Refresh. VI consensus TEN +133/LV -157 => TEN 41.3%; line LV -2.5 -> -3, total 50.5 -> 51.5. Raiders rookie QB Fernando Mendoza (late INT in Week 15). No new injury news this run (n/a). Indoor. => 41.5% vs ~40.5c (defirate blended 40). +1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "boards/2026-12-26.json"
+      ]
+    },
+    {
+      "id": "nfl-ari",
+      "label": "NFL: Cardinals ML at Saints",
+      "market_slug": "nfl-ari-no-2026-12-27",
+      "outcome": "Cardinals",
+      "prob": 0.255,
+      "starts_utc": "2026-12-27T18:00:00Z",
+      "ask_at_research": 0.265,
+      "bid_at_research": 0.255,
+      "liquidity_at_research": 234249,
+      "why": "Refresh. VI consensus ARI +277/NO -345 => ARI 25.5%; line NO -4 open -> -7 (Kalshi NO 63 -> 74%), total 45 -> 44.5. No new injury news this run (n/a). Indoor. Polymarket ARI ~26.5c ask => -1c, no edge.",
+      "sources": [
+        "vegasinsider.com/nfl/nfl-week-16-odds-2026/ (consensus, page updated 2026-12-26 7:24 PM)",
+        "defirate.com/odds/nfl/week-16/ (blended Kalshi + Polymarket US mids, Dec 27 1:34 AM ET)",
+        "boards/2026-12-26.json"
+      ]
+    }
+  ],
+  "lifts": {}
+}
