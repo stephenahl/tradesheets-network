@@ -29,7 +29,7 @@ Auto-kill: needs Stephen's ongoing time; needs inventory or shipping; legal or r
 ## Active ventures
 | Venture | Stage | Live since | Revenue | Next |
 |---|---|---|---|---|
-| TradeSheets Co. (Etsy + Gumroad spreadsheet templates) | live; new work stopped 11-30 (0 sales, day 47) | 2026-10-14 | $0 | Stephen: APPROVE BATCH or STOP ETSY |
+| TradeSheets Co. (Etsy + Gumroad spreadsheet templates) | live; new work stopped 11-30 (0 sales, day 73) | 2026-10-14 | $0 | Stephen: APPROVE BATCH or STOP ETSY |
 | Polymarket sports scanner | paper trial C1 | 2026-10-15 | not revenue (paper) | Score after 4 weeks or 40 combos |
 | Airbnb Host Business Manager (spreadsheet, Etsy + Gumroad) | appears live (public page 10-27, Gumroad storefront 11-14); publish not recorded | not recorded | $0 | Confirm publish date, then judge at 30 days |
 | Etsy Seller Business Manager (spreadsheet, Etsy + Gumroad) | on hold 11-30 (proposed 10-26, unanswered) | n/a | $0 | Only if Stephen picks it over Landlord |
