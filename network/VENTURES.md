@@ -34,6 +34,7 @@ Auto-kill: needs Stephen's ongoing time; needs inventory or shipping; legal or r
 | Airbnb Host Business Manager (spreadsheet, Etsy + Gumroad) | appears live (public page 10-27, Gumroad storefront 11-14); publish not recorded | not recorded | $0 | Confirm publish date, then judge at 30 days |
 | Etsy Seller Business Manager (spreadsheet, Etsy + Gumroad) | on hold 11-30 (proposed 10-26, unanswered) | n/a | $0 | Only if Stephen picks it over Landlord |
 | Landlord / Long-Term Rental Manager (spreadsheet, Etsy + Gumroad) | proposed 2026-11-30, score 24, waiting on Stephen's yes | n/a | $0 | Recommended only with APPROVE BATCH; then 1 Builder run |
+| Life & Meal Planner (consumer spreadsheet, Etsy + Gumroad + Pinterest) | proposed 2026-12-28, score 21, waiting on Stephen's yes (needs Etsy restart) | n/a | $0 | Build only after APPROVED; 1 Builder run |
 
 Strategist 2026-11-02: both build/launch slots are full (Airbnb Host launching; Etsy Seller waiting on Stephen's yes since 10-26), so no new venture proposed. Next in line: Landlord / Long-Term Rental Manager (24), then Real Estate Agent tracker (22). Bottleneck is traffic and approvals, not products; see businesses/_proposals/tradesheets-30day-review.md.
 
@@ -48,3 +49,5 @@ Strategist 2026-12-07: no new venture proposed. 0 ventures in build, but Stephen
 Strategist 2026-12-14: no new venture proposed. 0 ventures in build, but the 11-30 items (Landlord, APPROVE BATCH/STOP ETSY) are 14 days unanswered, and the newest scouting (12-10: DriveThruRPG killed by AI rule, itch.io 12, Whop 14) found nothing scoring 18+ off the stopped Etsy channel. n8n templates (idea) unscored; Researcher checks 12-15. 0 sales, $0 revenue, day 61.
 
 Strategist 2026-12-21: no venture proposed. Stephen has not answered the 11-30 items (21 days); Landlord (24) and the Etsy decision stay open, Airbnb/Etsy Seller unchanged, 0 sales, day 68. Newest scouting (12-15 n8n 16, 12-17 Sheets Pro tier 17) is under 18. Nothing else in build.
+
+Strategist 2026-12-28: proposed Life & Meal Planner (21; 12-22 planner and 12-24 meal planner scouting merged per the Researcher's bundle advice), the first unproposed idea at 18+ since Landlord. 0 ventures in build; it waits on the same Etsy decision, so nothing is built until Stephen answers. Landlord (24) still outranks it. 0 sales, $0 revenue, day 75; 11-30 items unanswered 28 days.
