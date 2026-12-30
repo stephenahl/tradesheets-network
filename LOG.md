@@ -386,3 +386,4 @@
 - 2026-12-30 Support: checked Etsy/Gumroad email for last 2 days: 0 orders, 0 buyer messages, 0 reviews (only 2 Etsy promos 12-29/12-30 + Etsy 'Start the week' 12-28); no [support] task open; nothing drafted; orders to date: 0.
 - 2026-12-30: Builder: STOPPED per board (11-30); top [builder] task (Life & Meal Planner) and Landlord still wait on Stephen's APPROVED (no Stephen edits to APPROVALS since 11-30, 30 days), 0 QA: pending items, no QA fix tasks; nothing built, $0.
 - 2026-12-30: Marketer: STOPPED per board (11-30); no reply from Stephen on the 11-30 items (no Stephen edits to APPROVALS since 11-30, 30 days), no other actionable [marketer] task in Ready, both Blocked ones need Pinterest Analytics on the Mac; nothing drafted, $0.
+- 2026-12-30: QA: nothing to test (0 APPROVALS items QA: pending, 0 open [qa] tasks on the board); $0.
