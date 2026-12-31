@@ -1,0 +1,154 @@
+{
+  "researched_at": "2026-12-31T16:40:00Z",
+  "method": "Polymarket gamma-api fetch was blocked again this run (permission not answered), so Polymarket prices come from mirrors: defirate (PM US BAL-CIN, Dec 31 6:17 AM ET), lines.com PM page (BAL-CIN spread/total, stored Dec 30 20:25 UTC), coinstats (PM CFB prices, Iowa-ND updated 15:18 UTC Dec 31; other CFB favourite prices undated). Where only a mid is known, ask = mid + 0.5c, bid = mid - 0.5c. Slugs: nfl-bal-cin-2027-01-01 from the lines.com PM URL; CFB slugs from coinstats URLs with the 'pm-' prefix removed (unverified); the BAL-CIN spread slug is assumed by pattern. Liquidity is from the mirror where given, otherwise estimated from 24h volume. Anchors: bet365 (Fox, Dec 30), Circa (VSIN, Dec 25-29), DraftKings (Fox, Dec 30), FanDuel research pages, BetMGM (Covers). Window: TNF BAL-CIN (Dec 31 8:15 PM ET), Dec 31 bowls, CFP quarterfinals Jan 1 (Rose Bowl ends the window at 01:00 UTC Jan 2). Skipped: Florida-Nebraska (kicked off ~1h after research began), NBA and tennis (lookup budget; ~40 used). No VALUE leg: every price within 2.5c of the no-vig line. Run combo.mjs live on the Mac to get real asks.",
+  "legs": [
+    {
+      "id": "nfl-bal-ml",
+      "label": "NFL TNF: Ravens ML at Bengals",
+      "market_slug": "nfl-bal-cin-2027-01-01",
+      "outcome": "Ravens",
+      "prob": 0.18,
+      "starts_utc": "2027-01-01T01:15:00Z",
+      "ask_at_research": 0.17,
+      "bid_at_research": 0.16,
+      "liquidity_at_research": 500000,
+      "why": "Anchor: bet365 (Dec 30) CIN -575/BAL +425 => BAL 18.2% no-vig; Circa (Dec 28, at -8.5) -435/+350 => 21.6% is stale; the line went -6.5 open -> -8.5 (Dec 28) -> -10.5 (Dec 30). QB: Brissett starts (Lamar on IR, priced weeks ago); Burrow full practice (rib). Injuries: BAL OUT LT Ronnie Stanley, CB Marlon Humphrey, S Kyle Hamilton, CB Awuzie; DL Campbell DNP (rest). CIN OUT CB Dax Hill, G Risner, DEs Johnson and Stewart, LB Bozeman. Injury chain: no Stanley means a backup LT vs CIN's edge rush, but CIN is also without two DEs and blitzes least in the NFL (18.5%); Brissett 66.2% comp unblitzed vs 55.2% blitzed, so the low blitz rate helps him. No Humphrey/Hamilton/Awuzie: Chase/Higgins face CB2-CB4 (pushes CIN passing props, already in the 51.5-52 total). Form: BAL W 23-20 OT vs CLE (first win since Wk 5), 5 straight games decided by <=3; CIN scored 41 vs IND, +8 TO margin vs BAL -10; CIN won Week 7 meeting 35-13. Stakes: CIN clinches AFC North with a win. EPA: BAL D top-15 EPA/play allowed (0.014), rush O 16th. Weather: clear, ~32F, light wind. All news was public before the move to -10.5 => 18% vs PM US 16.2c mid (~17c ask). +1c, no edge.",
+      "sources": [
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games (bet365, Dec 30)",
+        "defirate.com/odds/nfl/baltimore-vs-cincinnati-12-31-2026/ (PM US / Kalshi, Dec 31 6:17 AM ET)",
+        "lines.com/prediction-markets/sports/nfl/nfl-bal-cin-2027-01-01",
+        "teamrankings.com/nfl/matchup/ravens-bengals-week-17-2026/injuries",
+        "vsin.com/nfl/ravens-vs-bengals-predictions-week-17-thursday-night-football-odds-picks-and-player-props/ (Circa, Dec 28)",
+        "covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026"
+      ]
+    },
+    {
+      "id": "nfl-bal-sp",
+      "label": "NFL TNF: Ravens +10.5 at Bengals",
+      "market_slug": "nfl-bal-cin-2027-01-01-spread-home-10pt5",
+      "outcome": "Ravens",
+      "prob": 0.50,
+      "starts_utc": "2027-01-01T01:15:00Z",
+      "ask_at_research": 0.48,
+      "bid_at_research": 0.47,
+      "liquidity_at_research": 19000,
+      "why": "Anchor: bet365 CIN -10.5 (Dec 30; juice not shown, assume -110/-110) => 50%. Same research as nfl-bal-ml. For BAL: 5 straight games within 3 points; CIN 4-7 ATS as a 7.5-14 pt home favorite under Taylor; BAL 4-1 ATS as road dog under Minter; division dogs 16-8-1 ATS on TNF (all small-sample, weak). Against: BAL missing LT Stanley and three DBs; CIN needs the win for the division. No move => 50% vs PM 'Bengals by 11+' 53c (Ravens +10.5 ~48c ask). +2c, below the 3c bar. Spread slug assumed by pattern; PM spread volume only ~$19K, so the price may be thin.",
+      "sources": [
+        "foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games (bet365, Dec 30)",
+        "defirate.com/odds/nfl/baltimore-vs-cincinnati-12-31-2026/ (spread ladder, Dec 31 5:34 AM ET)",
+        "lines.com/prediction-markets/sports/nfl/nfl-bal-cin-2027-01-01",
+        "vsin.com/nfl/ravens-vs-bengals-predictions-week-17-thursday-night-football-odds-picks-and-player-props/"
+      ]
+    },
+    {
+      "id": "cfb-usc",
+      "label": "CFB Las Vegas Bowl: USC ML vs Ole Miss",
+      "market_slug": "cfb-usc-miss-2026-12-31",
+      "outcome": "USC",
+      "prob": 0.36,
+      "starts_utc": "2026-12-31T20:45:00Z",
+      "ask_at_research": 0.34,
+      "bid_at_research": 0.33,
+      "liquidity_at_research": 250000,
+      "why": "Anchor: FanDuel MISS -184/USC +152 => USC 38.0% no-vig; Circa MISS -3.5 (Dec 29 12:30 PM ET). Big move: Kalshi had USC 52% on Dec 17 and BetMGM had USC -115 before the opt-outs; now MISS -3.5 and PM MISS 67%. Opt-outs: USC LT Elijah Paige and star DE Luke Wafle out, plus 'several of its most productive pass rushers' (USC had 24 sacks); QB Maiava plays. Ole Miss lost OC John David Baker and has several injuries; QB Trinidad Chambliss. Matchup: USC pass D 94th in success rate allowed (44.9%) vs Ole Miss pass O 26th (47.0%), and USC loses its pass rush; Ole Miss RZ TD 76.6% vs USC 62.9%; USC O top-10 success rate (50.5%), Ole Miss 87th in EPA/play; MISS allows 153.6 rush yds/g. ppg MISS 35.1/24.3, USC 32.1/23.0. Indoor (Allegiant). numberFire MISS 63.2%. -2 because the book anchor may be older than the PM move (PM 67% implies about -5) and the opt-outs hit exactly USC's weak spot => 36% vs ~34c ask. +2c, below the 3c bar; anchor timing uncertain.",
+      "sources": [
+        "fanduel.com/research/usc-vs-ole-miss-las-vegas-bowl-college-football-odds-picks-best-bets-for-12-31-2026",
+        "vsin.com/college-football/usc-vs-ole-miss-prediction-las-vegas-bowl-december-31-2026/ (Circa, Dec 29)",
+        "covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026",
+        "ats.io/college-football/usc-vs-ole-miss-prediction-las-vegas-bowl-2026/",
+        "coinstats.app/prediction-markets/odds/sports/college-football/"
+      ]
+    },
+    {
+      "id": "cfb-smu",
+      "label": "CFB Sun Bowl: SMU ML vs UCLA",
+      "market_slug": "cfb-smu-ucla-2026-12-31",
+      "outcome": "SMU",
+      "prob": 0.235,
+      "starts_utc": "2026-12-31T19:00:00Z",
+      "ask_at_research": 0.225,
+      "bid_at_research": 0.215,
+      "liquidity_at_research": 150000,
+      "why": "Anchor: no current one. BetMGM SMU +165/UCLA -200 (Covers, ~Dec 29) => SMU 36.1% no-vig, but PM now UCLA 78% (Kalshi UCLA 65% on Dec 17), so the market has moved ~13 pts since: consistent with Covers' note that SMU misses at least six starters and may lose QB Kevin Jennings. UCLA D top-10 in havoc rate (19.6%) and EPA/play; UCLA lost 3 straight and missed the CFP (motivation question); UCLA may have a few opt-outs. Without a current book price, stay near the market: +1 for the motivation question => 23.5% vs ~22.5c. +1c, no edge. Starting QB unconfirmed (n/a).",
+      "sources": [
+        "covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026",
+        "covers.com/ncaaf/bowl-game-odds (Kalshi, Dec 17)",
+        "coinstats.app/prediction-markets/odds/sports/college-football/"
+      ]
+    },
+    {
+      "id": "cfb-bayl",
+      "label": "CFB Texas Bowl: Baylor ML vs Missouri",
+      "market_slug": "cfb-bayl-missr-2026-12-31",
+      "outcome": "Baylor",
+      "prob": 0.435,
+      "starts_utc": "2027-01-01T00:30:00Z",
+      "ask_at_research": 0.435,
+      "bid_at_research": 0.425,
+      "liquidity_at_research": 40000,
+      "why": "Anchor: BetMGM BAY +120/MIZ -147 (Covers, ~Dec 29) => BAY 43.3% no-vig. Neither starting QB plays; MIZ backup Matt Zollers (121 dropbacks) behind a strong OL; Baylor lost its OC and its best defensive player; MIZ D 18th in havoc rate (18.7%). PM MIZ 57% => BAY ~43.5c ask. Nothing unpriced => 43.5%. 0c, no edge. PM 24h volume only $50K: liquidity may be thin.",
+      "sources": [
+        "covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026",
+        "coinstats.app/prediction-markets/odds/sports/college-football/"
+      ]
+    },
+    {
+      "id": "cfb-iowa",
+      "label": "CFP Cotton Bowl: Iowa ML vs Notre Dame",
+      "market_slug": "cfb-iowa-nd-2027-01-01",
+      "outcome": "Iowa",
+      "prob": 0.235,
+      "starts_utc": "2027-01-01T17:00:00Z",
+      "ask_at_research": 0.23,
+      "bid_at_research": 0.22,
+      "liquidity_at_research": 259000,
+      "why": "Anchor: DraftKings ND -395/IOWA +310 (Dec 30) => Iowa 23.4%; FanDuel -410/+315 => 23.1%; Circa ND -10 (Dec 25), FD now -10.5. Efficiency (FEI/BCFToys): O ND 5th vs Iowa 40th; D ND 4th vs Iowa 6th; O points/drive ND 2nd vs Iowa 56th. ppg ND 39.3/13.2 (1st D), Iowa 28.3/12.7 (2nd D). ND led the nation in TO margin (25 takeaways/7 giveaways) but allowed 25 sacks. SOS (Sagarin) ND 60th, Iowa 21st. QBs: CJ Carr 27 TD/4 INT; Iowa's Hank Brown 12-24 in the first round. First round: Iowa beat Tennessee but was outgained by ~70 yds (35% success rate, 3.8 ypc); ND had a bye (lost to BYU earlier). Iowa 10-3 ATS, unders 9 of 13 (low totals help the dog). Indoor (AT&T). Injuries/opt-outs: none reported (n/a). +0.2 for the low total => 23.5% vs 23c. +0.5c, no edge.",
+      "sources": [
+        "foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games (DraftKings, Dec 30)",
+        "fanduel.com/research/notre-dame-vs-iowa-cotton-bowl-college-football-odds-picks-best-bets-1-1-2027",
+        "vsin.com/college-football/iowa-vs-notre-dame-cfp-prediction-cotton-bowl-january-1-2027/",
+        "coinstats.app/prediction-markets/odds/sports/pm-cfb-iowa-nd-2027-01-01/ (updated 15:18 UTC)"
+      ]
+    },
+    {
+      "id": "cfb-byu",
+      "label": "CFP Peach Bowl: BYU ML vs Georgia",
+      "market_slug": "cfb-byu-ga-2027-01-01",
+      "outcome": "BYU",
+      "prob": 0.13,
+      "starts_utc": "2027-01-01T21:00:00Z",
+      "ask_at_research": 0.125,
+      "bid_at_research": 0.115,
+      "liquidity_at_research": 300000,
+      "why": "Anchor: DraftKings UGA -900/BYU +600 (Dec 30) => BYU 13.7%; FanDuel -1050/+660 => 12.6%; blend 13.1%. Circa UGA -17 (Dec 25), now -17.5. Efficiency: UGA 1st in net yards/play, 1st adj. D, 2nd adj. O; BYU 11th adj. O, 18th adj. D. ppg UGA 42.2/13.1, BYU 31.6/18.8. BYU beat Indiana 31-21 (5.67 yds/play, 48% success, 64% 3rd down; helped by a 100-yd pick-six). UGA long layoff (bye), lost to Auburn and beat Alabama by 3 each. QBs Stockton (UGA) and Bachmeier (BYU). BYU covered 9 of 13. Indoor (Atlanta, near home for UGA). Injuries/opt-outs n/a. => 13% vs ~12.5c. +0.5c, no edge.",
+      "sources": [
+        "foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games (DraftKings, Dec 30)",
+        "fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027",
+        "vsin.com/college-football/byu-vs-georgia-cfp-prediction-peach-bowl-january-1-2027/",
+        "coinstats.app/prediction-markets/odds/sports/college-football/"
+      ]
+    },
+    {
+      "id": "cfb-wake",
+      "label": "CFP Rose Bowl: Wake Forest ML vs Texas",
+      "market_slug": "cfb-tx-wake-2027-01-01",
+      "outcome": "Wake Forest",
+      "prob": 0.40,
+      "starts_utc": "2027-01-02T01:00:00Z",
+      "ask_at_research": 0.395,
+      "bid_at_research": 0.385,
+      "liquidity_at_research": 150000,
+      "why": "Anchor: DraftKings TEX -175/WF +145 (Dec 30) => WF 39.1%; FanDuel -160/+132 => 41.2%; blend 40.2%. Circa TEX -3 (Dec 25) -> -3.5 now. Coaching: Jake Dickert left for Michigan (Dec 11); interim Justin Kramer, coordinators Ezell and Hazelton stay (public for 3 weeks, priced). WF led the nation in yards/play, top-15 D by yards/play, 42.6 ppg (2nd)/16.7 allowed; QB Gio Lopez 25 TD/2 INT, 490 rush yds, 12 rush TD. Texas 100th in yards/play, 3.7 ypc, 30.3/17.1; but Texas faced the 7th-toughest defenses vs WF 81st (SOS gap). Arch Manning wore a sling before the Boise St. game, then 22-31, 248, 3 TD. Texas played Dec 19-20 (rhythm), WF had a bye. Outdoors, possible rain and wind (favors the lower-variance side slightly). numberFire TEX 53.1%. Total 43.5 at DK/FD vs Circa 51 earlier (weather). No net move => 40% vs ~39.5c. +0.5c, no edge.",
+      "sources": [
+        "foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games (DraftKings, Dec 30)",
+        "fanduel.com/research/texas-vs-wake-forest-rose-bowl-college-football-odds-picks-best-bets-1-1-2027",
+        "vsin.com/college-football/texas-vs-wake-forest-cfp-prediction-rose-bowl-january-1-2027/",
+        "foxsports.com/articles/cfb/no-4-wake-forest-prepares-for-a-pair-of-unexpected-developments-the-rose-bowl-and-no-jake-dickert",
+        "coinstats.app/prediction-markets/odds/sports/college-football/"
+      ]
+    }
+  ],
+  "lifts": {
+    "nfl-bal-ml|nfl-bal-sp": 2.0
+  }
+}
